@@ -1,1743 +1,1759 @@
 {
   "user": "mgifford",
-  "generated": "2026-11-15T05:36:25.713Z",
+  "generated": "2026-11-30T07:24:23.808Z",
   "period": {
     "days": 14,
-    "start": "2026-11-01",
-    "end": "2026-11-15"
+    "start": "2026-11-16",
+    "end": "2026-11-30"
   },
   "summary": {
-    "totalEvents": 295,
-    "totalDaysWithActivity": 4,
-    "averagePerDay": "21.1",
+    "totalEvents": 300,
+    "totalDaysWithActivity": 6,
+    "averagePerDay": "21.4",
     "topRepositories": [
       {
-        "repo": "mgifford/ACCESSIBILITY.md",
-        "count": 61
+        "repo": "mgifford/drupal-core-lab",
+        "count": 164
       },
       {
-        "repo": "mgifford/vital-core",
-        "count": 36
+        "repo": "mgifford/open-scans",
+        "count": 55
       },
       {
-        "repo": "mgifford/WCAG_by_Role",
-        "count": 34
-      },
-      {
-        "repo": "mgifford/DiDay",
-        "count": 33
-      },
-      {
-        "repo": "mgifford/openacr-release-evidence",
+        "repo": "localgovdrupal/vital-core-lgd-data",
         "count": 31
       },
       {
-        "repo": "mgifford/open-market-research-mcp",
-        "count": 17
+        "repo": "mgifford/drupal-core",
+        "count": 11
       },
       {
-        "repo": "mgifford/vital-core-lgd",
-        "count": 15
+        "repo": "mgifford/oln",
+        "count": 9
       },
       {
-        "repo": "mgifford/FOSDEM-website",
-        "count": 15
+        "repo": "mgifford/vital-core-nsf-data",
+        "count": 9
       },
       {
         "repo": "mgifford/vital-core-data",
-        "count": 14
+        "count": 8
       },
       {
-        "repo": "mgifford/accessibility-skills",
-        "count": 10
+        "repo": "mgifford/sunclipse",
+        "count": 6
+      },
+      {
+        "repo": "mgifford/svg-review",
+        "count": 4
+      },
+      {
+        "repo": "mgifford/record-a-goose-sighting",
+        "count": 2
       }
     ],
     "activityByType": [
       {
         "type": "commit",
-        "count": 103
-      },
-      {
-        "type": "delete",
-        "count": 72
+        "count": 142
       },
       {
         "type": "pull request",
-        "count": 70
+        "count": 65
       },
       {
         "type": "create",
-        "count": 41
+        "count": 45
       },
       {
-        "type": "issue comment",
-        "count": 7
-      },
-      {
-        "type": "public",
-        "count": 1
+        "type": "delete",
+        "count": 44
       },
       {
         "type": "issue",
-        "count": 1
+        "count": 4
       }
     ]
   },
   "dailyActivity": [
     {
-      "date": "2026-11-11",
-      "total": 32,
+      "date": "2026-11-25",
+      "total": 1,
       "byType": {
-        "create": 5,
-        "commit": 25,
-        "delete": 2
+        "commit": 1
       },
       "byRepo": {
-        "mgifford/vital-core": 13,
-        "mgifford/html2sign-language": 3,
-        "mgifford/EchoLocate": 9,
-        "mgifford/openacr-release-evidence": 3,
-        "mgifford/vital-core-data": 4
+        "mgifford/svg-review": 1
       },
       "events": [
         {
-          "type": "create",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-11T23:33:24Z"
-        },
-        {
           "type": "commit",
-          "repo": "mgifford/html2sign-language",
-          "timestamp": "2026-11-11T23:14:07Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/EchoLocate",
-          "timestamp": "2026-11-11T22:12:49Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/EchoLocate",
-          "timestamp": "2026-11-11T21:55:53Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-11T21:51:37Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-11T21:50:28Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-11T21:49:16Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-11T21:34:24Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/EchoLocate",
-          "timestamp": "2026-11-11T20:16:53Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-11T22:19:41Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/EchoLocate",
-          "timestamp": "2026-11-11T20:10:36Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-11-11T22:16:50Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-11T22:12:38Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-11-11T22:08:19Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-11-11T19:58:35Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/EchoLocate",
-          "timestamp": "2026-11-11T19:56:25Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/html2sign-language",
-          "timestamp": "2026-11-11T23:29:52Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-11T23:28:50Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-11T23:27:53Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/EchoLocate",
-          "timestamp": "2026-11-11T20:16:55Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-11T21:41:48Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-11T21:36:20Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/html2sign-language",
-          "timestamp": "2026-11-11T22:35:18Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-11-11T22:26:06Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/EchoLocate",
-          "timestamp": "2026-11-11T19:34:37Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/EchoLocate",
-          "timestamp": "2026-11-11T23:33:25Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/EchoLocate",
-          "timestamp": "2026-11-11T22:01:59Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-11T21:56:59Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-11T21:53:49Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-11T21:52:16Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-11T21:51:57Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-11T21:45:59Z"
+          "repo": "mgifford/svg-review",
+          "timestamp": "2026-11-26T02:59:10Z"
         }
       ]
     },
     {
-      "date": "2026-11-12",
-      "total": 138,
+      "date": "2026-11-26",
+      "total": 92,
       "byType": {
-        "commit": 52,
-        "create": 25,
-        "delete": 61
+        "commit": 66,
+        "delete": 12,
+        "create": 14
       },
       "byRepo": {
-        "mgifford/vital-core-nsf-data": 3,
-        "mgifford/DiDay": 12,
-        "mgifford/open-market-research-mcp": 10,
-        "mgifford/openacr-release-evidence": 24,
-        "mgifford/vital-core": 7,
-        "mgifford/vital-core-data": 4,
-        "mgifford/WCAG_by_Role": 5,
-        "mgifford/ACCESSIBILITY.md": 61,
-        "mgifford/accessibility-skills": 10,
-        "mgifford/vital-core-lgd-data": 2
+        "mgifford/open-scans": 18,
+        "mgifford/vital-core-data": 7,
+        "mgifford/drupal-core-lab": 40,
+        "mgifford/vital-core-nsf-data": 7,
+        "localgovdrupal/vital-core-lgd-data": 12,
+        "mgifford/drupal-core": 3,
+        "mgifford/record-a-goose-sighting": 1,
+        "mgifford/openacr-release-evidence": 1,
+        "mgifford/svg-review": 3
       },
       "events": [
         {
           "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-11-12T20:24:38Z"
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T01:36:35Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-12T22:31:50Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-12T22:44:52Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-12T22:44:21Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-12T22:40:46Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-12T22:47:03Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T18:35:40Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-12T21:17:54Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-12T21:16:34Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-12T21:03:34Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T21:03:28Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-12T21:17:58Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-12T21:00:40Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-12T17:42:09Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-12T17:32:03Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-12T19:06:21Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-11-12T20:27:39Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-12T18:39:37Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-12T18:57:57Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-12T17:58:08Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-12T17:52:36Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-12T21:17:46Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T22:30:50Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T18:39:17Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-12T18:58:40Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-12T21:05:33Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-12T18:56:18Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T20:59:25Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T18:49:40Z"
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-26T22:10:59Z"
         },
         {
           "type": "delete",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-12T17:58:10Z"
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-26T22:07:25Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-12T21:17:40Z"
+          "repo": "mgifford/vital-core-data",
+          "timestamp": "2026-11-26T21:56:44Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T01:47:05Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T17:47:27Z"
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-26T21:05:17Z"
         },
         {
           "type": "create",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-12T21:08:57Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T17:46:28Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-12T21:02:47Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-12T17:40:09Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T18:49:52Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-12T18:33:35Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T18:55:21Z"
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T01:32:50Z"
         },
         {
           "type": "delete",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-12T17:49:55Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T17:46:40Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T23:21:55Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-11-12T11:40:52Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-11-12T11:07:02Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-12T17:50:50Z"
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-26T22:21:48Z"
         },
         {
           "type": "commit",
           "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-11-12T11:00:07Z"
+          "timestamp": "2026-11-26T21:54:15Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-26T22:07:24Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-26T17:55:40Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T17:54:15Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-26T21:53:46Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T21:00:45Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T00:52:11Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T23:21:53Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T22:53:02Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T21:01:50Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core",
+          "timestamp": "2026-11-26T20:17:55Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T22:13:56Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-26T23:23:39Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T23:01:46Z"
         },
         {
           "type": "commit",
           "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-11-12T11:16:41Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:52:04Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:37Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:28Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:19Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/accessibility-skills",
-          "timestamp": "2026-11-12T07:45:13Z"
+          "timestamp": "2026-11-26T16:07:20Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T07:43:12Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:58Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T01:38:18Z"
         },
         {
           "type": "create",
-          "repo": "mgifford/accessibility-skills",
-          "timestamp": "2026-11-12T07:40:27Z"
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-26T22:10:33Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/vital-core-lgd-data",
-          "timestamp": "2026-11-12T11:09:53Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:17:39Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/accessibility-skills",
-          "timestamp": "2026-11-12T06:57:40Z"
+          "repo": "mgifford/vital-core-data",
+          "timestamp": "2026-11-26T19:21:34Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T06:27:41Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T18:34:54Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T15:33:36Z"
         },
         {
           "type": "create",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T06:28:26Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T00:41:21Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T05:59:28Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T18:01:11Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T17:53:11Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-26T23:23:41Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T23:22:45Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T07:56:17Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/accessibility-skills",
-          "timestamp": "2026-11-12T07:53:11Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:52:05Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:56Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:48Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:44Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:22Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:15Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:13Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:02Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:50:57Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T17:53:59Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:50:34Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:45:23Z"
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-26T17:46:19Z"
         },
         {
           "type": "create",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:34:35Z"
+          "repo": "mgifford/record-a-goose-sighting",
+          "timestamp": "2026-11-26T23:20:07Z"
         },
         {
           "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:52:09Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:52:02Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:34Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:16Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-12T07:50:59Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:50:58Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T17:52:06Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/accessibility-skills",
-          "timestamp": "2026-11-12T07:45:11Z"
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-26T23:17:37Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/vital-core-lgd-data",
-          "timestamp": "2026-11-12T11:17:08Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:52:00Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:45Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:30Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:29Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:18Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:10Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:08Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:04Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:01Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T17:48:43Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T06:48:26Z"
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-26T17:42:47Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T23:22:29Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T22:53:02Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core",
+          "timestamp": "2026-11-26T20:17:56Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-26T14:13:02Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-26T22:20:33Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T18:34:57Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-26T22:19:04Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T19:33:41Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-26T19:23:54Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T17:54:00Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T17:52:39Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-26T21:31:32Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-26T18:52:14Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-data",
+          "timestamp": "2026-11-26T18:50:54Z"
         },
         {
           "type": "commit",
           "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-11-12T10:59:33Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-12T07:55:55Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/accessibility-skills",
-          "timestamp": "2026-11-12T05:58:24Z"
+          "timestamp": "2026-11-26T15:51:52Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T05:57:06Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:52:03Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:59Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:54Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:32Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:14Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:03Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:50:53Z"
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-26T15:51:48Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T06:10:01Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:10:12Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T21:01:49Z"
         },
         {
           "type": "create",
-          "repo": "mgifford/accessibility-skills",
-          "timestamp": "2026-11-12T05:47:22Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T15:30:44Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T06:59:03Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T06:57:57Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-12T06:11:26Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T15:25:06Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-12T06:10:50Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:53Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:49Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:47Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:33Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:24Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:12Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:50:55Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T17:52:04Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/accessibility-skills",
-          "timestamp": "2026-11-12T07:42:16Z"
+          "repo": "mgifford/vital-core-data",
+          "timestamp": "2026-11-26T14:28:34Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T23:22:44Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-26T18:41:19Z"
         },
         {
           "type": "create",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T07:34:03Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T22:23:00Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-12T07:55:53Z"
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-26T22:12:05Z"
         },
         {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:57Z"
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-26T22:11:13Z"
         },
         {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:38Z"
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-26T14:23:28Z"
         },
         {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:21Z"
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-11-26T14:12:58Z"
         },
         {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:51:07Z"
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-26T14:09:07Z"
         },
         {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:50:59Z"
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T09:23:46Z"
         },
         {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:50:52Z"
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-11-26T12:20:50Z"
         },
         {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:50:49Z"
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-11-26T12:19:17Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T09:06:28Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-data",
+          "timestamp": "2026-11-26T12:34:00Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T19:32:23Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-11-26T12:21:10Z"
         },
         {
           "type": "create",
+          "repo": "mgifford/drupal-core",
+          "timestamp": "2026-11-26T19:05:05Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T15:32:56Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T15:31:14Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T15:24:43Z"
+        },
+        {
+          "type": "commit",
           "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T07:50:35Z"
+          "timestamp": "2026-11-26T18:33:44Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T06:44:36Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-data",
+          "timestamp": "2026-11-26T17:58:23Z"
         },
         {
           "type": "delete",
-          "repo": "mgifford/accessibility-skills",
-          "timestamp": "2026-11-12T07:17:49Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T17:54:17Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T07:17:38Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T17:53:10Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T07:00:19Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T06:59:33Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T06:49:26Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T06:42:34Z"
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-26T12:27:36Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/accessibility-skills",
-          "timestamp": "2026-11-12T06:50:44Z"
+          "repo": "mgifford/svg-review",
+          "timestamp": "2026-11-26T09:23:11Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T06:05:26Z"
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-11-26T14:10:34Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-12T06:03:14Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-26T09:08:45Z"
         },
         {
-          "type": "delete",
-          "repo": "mgifford/ACCESSIBILITY.md",
-          "timestamp": "2026-11-12T05:59:29Z"
+          "type": "commit",
+          "repo": "mgifford/svg-review",
+          "timestamp": "2026-11-26T08:46:52Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/svg-review",
+          "timestamp": "2026-11-26T06:43:54Z"
         }
       ]
     },
     {
-      "date": "2026-11-13",
-      "total": 64,
+      "date": "2026-11-27",
+      "total": 137,
       "byType": {
-        "commit": 16,
-        "create": 7,
-        "delete": 2,
-        "issue comment": 7,
-        "issue": 1,
-        "pull request": 31
+        "create": 29,
+        "delete": 30,
+        "commit": 64,
+        "pull request": 14
       },
       "byRepo": {
-        "mgifford/DiDay": 4,
-        "mgifford/WCAG_by_Role": 24,
-        "mgifford/FOSDEM-website": 15,
-        "mgifford/openacr-release-evidence": 4,
-        "mgifford/vital-core": 4,
-        "mgifford/open-market-research-mcp": 7,
-        "mgifford/vital-core-data": 3,
-        "w3c/wai-arrm": 2,
-        "mgifford/vital-core-lgd-data": 1
+        "mgifford/drupal-core-lab": 92,
+        "localgovdrupal/vital-core-lgd-data": 12,
+        "mgifford/open-scans": 22,
+        "mgifford/vital-core-nsf-data": 2,
+        "mgifford/drupal-core": 8,
+        "mgifford/vital-core-data": 1
+      },
+      "events": [
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T16:15:15Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T01:48:36Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T23:25:54Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T00:58:43Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T23:11:53Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T00:54:45Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T02:51:12Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T03:08:22Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T03:08:04Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:22:18Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T23:40:23Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T23:35:25Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T02:29:16Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-27T18:39:22Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T23:25:53Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T02:19:25Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T23:17:54Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T21:40:14Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T21:40:12Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:22:06Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T14:37:03Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T14:21:05Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T19:34:12Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T21:56:58Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-11-27T21:37:10Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-27T21:36:28Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T16:37:03Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T21:26:50Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:52:20Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T16:19:14Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:42:06Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T16:12:16Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:27:33Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:22:20Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:22:09Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core",
+          "timestamp": "2026-11-27T18:12:37Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:10:50Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:52:19Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:42:04Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:35:02Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:10:49Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:10:49Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T15:47:14Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-data",
+          "timestamp": "2026-11-27T21:39:40Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-27T17:44:19Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T21:26:36Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T21:26:34Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:50:06Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-27T17:30:52Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T16:38:34Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:21:43Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:21:41Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:21:27Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core",
+          "timestamp": "2026-11-27T16:14:11Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T14:15:32Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T01:32:40Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T16:08:53Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core",
+          "timestamp": "2026-11-27T18:12:50Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T16:48:43Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T15:51:01Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T14:21:22Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T14:21:03Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:56:01Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:53:23Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T15:56:28Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T15:56:15Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-27T15:52:33Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T14:49:54Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T14:25:35Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:22:36Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T16:10:58Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T14:36:13Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T15:55:31Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core",
+          "timestamp": "2026-11-27T15:52:51Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T14:21:41Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T15:29:52Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-27T14:08:08Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T15:50:59Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:35:00Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:21:54Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T14:37:05Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core",
+          "timestamp": "2026-11-27T17:17:46Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T16:36:11Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T16:30:27Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T15:35:06Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-27T14:19:15Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-27T12:11:44Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T04:38:33Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T02:53:52Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T02:41:16Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T02:25:39Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T02:24:48Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T00:57:43Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T23:25:39Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T21:26:22Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:53:09Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-27T19:17:52Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core",
+          "timestamp": "2026-11-27T18:12:38Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:39:28Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-11-28T04:15:40Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core",
+          "timestamp": "2026-11-27T18:12:49Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:10:48Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T16:48:45Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T03:07:43Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T03:07:28Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T03:01:27Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T02:41:15Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T16:11:00Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-27T15:40:21Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T00:54:47Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core",
+          "timestamp": "2026-11-27T15:52:52Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T15:47:12Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T15:31:19Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T14:28:23Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T14:25:49Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T14:21:43Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-27T14:21:20Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-27T12:24:10Z"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T04:38:43Z",
+          "number": 148
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-27T19:26:42Z"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T03:08:21Z",
+          "number": 147
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T03:08:03Z",
+          "number": 146
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T03:07:42Z",
+          "number": 145
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T03:07:27Z",
+          "number": 144
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T03:06:01Z",
+          "number": 147
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T03:04:45Z",
+          "number": 146
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T03:01:41Z",
+          "number": 145
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T02:54:11Z",
+          "number": 144
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T02:41:13Z",
+          "number": 143
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T02:40:56Z",
+          "number": 142
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T02:27:18Z",
+          "number": 143
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T02:19:55Z",
+          "number": 142
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:37:10Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:21:56Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:21:25Z"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T01:48:31Z",
+          "number": 141
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-27T18:10:50Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "total": 24,
+      "byType": {
+        "commit": 8,
+        "create": 2,
+        "pull request": 13,
+        "delete": 1
+      },
+      "byRepo": {
+        "localgovdrupal/vital-core-lgd-data": 7,
+        "mgifford/drupal-core-lab": 16,
+        "mgifford/record-a-goose-sighting": 1
       },
       "events": [
         {
           "type": "commit",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-13T23:13:06Z"
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-28T09:10:36Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T20:03:11Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T05:44:33Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/FOSDEM-website",
-          "timestamp": "2026-11-13T19:48:14Z"
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-28T19:12:58Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-28T18:35:17Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-28T16:27:00Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-29T03:13:39Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-28T08:58:32Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-11-28T19:22:02Z"
         },
         {
           "type": "create",
-          "repo": "mgifford/FOSDEM-website",
-          "timestamp": "2026-11-13T19:26:10Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T05:47:48Z"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-29T02:45:07Z",
+          "number": 155
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-29T02:41:18Z",
+          "number": 154
         },
         {
           "type": "create",
-          "repo": "mgifford/FOSDEM-website",
-          "timestamp": "2026-11-13T19:26:10Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-13T16:58:26Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T16:38:11Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T14:39:38Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-13T14:30:40Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T14:10:25Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-13T13:55:26Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-13T14:53:19Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-13T14:37:27Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T06:39:48Z"
         },
         {
           "type": "delete",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-13T14:09:01Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T06:21:55Z"
         },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T06:52:39Z",
+          "number": 153
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T06:49:52Z",
+          "number": 153
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T06:45:03Z",
+          "number": 152
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T06:40:21Z",
+          "number": 152
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T06:39:55Z",
+          "number": 151
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T06:21:52Z",
+          "number": 150
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/record-a-goose-sighting",
+          "timestamp": "2026-11-28T06:21:40Z",
+          "number": 20
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T05:47:57Z",
+          "number": 150
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T05:44:32Z",
+          "number": 149
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T05:11:40Z",
+          "number": 149
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-28T05:04:06Z",
+          "number": 148
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "total": 38,
+      "byType": {
+        "commit": 3,
+        "pull request": 31,
+        "issue": 3,
+        "delete": 1
+      },
+      "byRepo": {
+        "mgifford/oln": 7,
+        "mgifford/open-scans": 11,
+        "mgifford/drupal-core-lab": 14,
+        "mgifford/sunclipse": 6
+      },
+      "events": [
         {
           "type": "commit",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-13T13:46:31Z"
+          "repo": "mgifford/oln",
+          "timestamp": "2026-11-29T07:00:36Z"
         },
         {
-          "type": "create",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T19:19:27Z"
+          "type": "pull request",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-30T03:02:04Z",
+          "number": 452
         },
         {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-11-13T17:44:11Z"
+          "type": "pull request",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-30T02:46:41Z",
+          "number": 452
         },
         {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-11-13T17:31:59Z"
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-30T02:46:36Z",
+          "number": 160
         },
         {
-          "type": "commit",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T16:56:14Z"
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-30T02:27:38Z",
+          "number": 160
         },
         {
-          "type": "issue comment",
-          "repo": "mgifford/FOSDEM-website",
-          "timestamp": "2026-11-13T20:16:31Z",
-          "title": "A11y/08 test screenreader",
-          "number": 6,
-          "url": "https://github.com/mgifford/FOSDEM-website/pull/6"
+          "type": "pull request",
+          "repo": "mgifford/sunclipse",
+          "timestamp": "2026-11-30T01:56:06Z",
+          "number": 7
         },
         {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-11-13T15:24:39Z"
+          "type": "pull request",
+          "repo": "mgifford/sunclipse",
+          "timestamp": "2026-11-30T01:48:59Z",
+          "number": 7
         },
         {
-          "type": "create",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-13T14:41:39Z"
+          "type": "pull request",
+          "repo": "mgifford/sunclipse",
+          "timestamp": "2026-11-30T01:44:14Z",
+          "number": 6
         },
         {
-          "type": "issue comment",
-          "repo": "w3c/wai-arrm",
-          "timestamp": "2026-11-13T22:27:17Z",
-          "title": "Possible mismatch in user persona within ARRM case study",
-          "number": 120,
-          "url": "https://github.com/w3c/wai-arrm/issues/120"
+          "type": "pull request",
+          "repo": "mgifford/sunclipse",
+          "timestamp": "2026-11-30T01:33:39Z",
+          "number": 6
         },
         {
           "type": "issue",
-          "repo": "w3c/wai-arrm",
-          "timestamp": "2026-11-13T22:22:07Z",
-          "title": "Possible mismatch in user persona within ARRM case study",
-          "number": 120,
-          "url": "https://github.com/w3c/wai-arrm/issues/120"
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-30T01:30:23Z",
+          "title": "SCAN: https://openehr.org/",
+          "number": 451,
+          "url": "https://github.com/mgifford/open-scans/issues/451"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-30T01:28:11Z",
+          "title": "SCAN: https://www.gdhf.digital/",
+          "number": 450,
+          "url": "https://github.com/mgifford/open-scans/issues/450"
         },
         {
           "type": "pull request",
-          "repo": "mgifford/FOSDEM-website",
-          "timestamp": "2026-11-13T22:00:01Z",
-          "number": 13
+          "repo": "mgifford/sunclipse",
+          "timestamp": "2026-11-30T01:23:27Z",
+          "number": 4
         },
         {
           "type": "pull request",
-          "repo": "mgifford/FOSDEM-website",
-          "timestamp": "2026-11-13T21:57:53Z",
-          "number": 13
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-30T01:19:11Z",
+          "number": 449
         },
         {
           "type": "pull request",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-13T21:07:21Z",
-          "number": 11
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-13T13:46:59Z"
-        },
-        {
-          "type": "issue comment",
-          "repo": "mgifford/FOSDEM-website",
-          "timestamp": "2026-11-13T20:16:26Z",
-          "title": "A11y/07 test focus",
-          "number": 5,
-          "url": "https://github.com/mgifford/FOSDEM-website/pull/5"
-        },
-        {
-          "type": "issue comment",
-          "repo": "mgifford/FOSDEM-website",
-          "timestamp": "2026-11-13T20:14:54Z",
-          "title": "A11y/06 test skipto",
-          "number": 4,
-          "url": "https://github.com/mgifford/FOSDEM-website/pull/4"
-        },
-        {
-          "type": "issue comment",
-          "repo": "mgifford/FOSDEM-website",
-          "timestamp": "2026-11-13T20:14:50Z",
-          "title": "test: add Playwright + axe-core accessibility crawl",
-          "number": 3,
-          "url": "https://github.com/mgifford/FOSDEM-website/pull/3"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-lgd-data",
-          "timestamp": "2026-11-13T19:59:33Z"
-        },
-        {
-          "type": "issue comment",
-          "repo": "mgifford/FOSDEM-website",
-          "timestamp": "2026-11-13T20:08:45Z",
-          "title": "a11y: let an explicit light choice override the OS dark preference",
-          "number": 2,
-          "url": "https://github.com/mgifford/FOSDEM-website/pull/2"
+          "repo": "mgifford/sunclipse",
+          "timestamp": "2026-11-30T01:19:00Z",
+          "number": 4
         },
         {
           "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T20:03:10Z",
-          "number": 16
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-30T01:14:36Z",
+          "number": 449
         },
         {
           "type": "pull request",
-          "repo": "mgifford/FOSDEM-website",
-          "timestamp": "2026-11-13T19:54:48Z",
-          "number": 12
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-30T00:59:12Z",
+          "number": 159
         },
         {
           "type": "pull request",
-          "repo": "mgifford/FOSDEM-website",
-          "timestamp": "2026-11-13T19:54:40Z",
-          "number": 11
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-30T00:58:54Z",
+          "number": 158
         },
         {
           "type": "pull request",
-          "repo": "mgifford/FOSDEM-website",
-          "timestamp": "2026-11-13T19:54:33Z",
-          "number": 10
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-30T00:58:16Z",
+          "number": 448
         },
         {
           "type": "pull request",
-          "repo": "mgifford/FOSDEM-website",
-          "timestamp": "2026-11-13T19:54:12Z",
-          "number": 9
+          "repo": "mgifford/oln",
+          "timestamp": "2026-11-30T00:13:06Z",
+          "number": 4
         },
         {
-          "type": "commit",
-          "repo": "mgifford/FOSDEM-website",
-          "timestamp": "2026-11-13T19:30:27Z"
+          "type": "pull request",
+          "repo": "mgifford/oln",
+          "timestamp": "2026-11-30T00:08:55Z",
+          "number": 4
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/oln",
+          "timestamp": "2026-11-30T00:06:17Z",
+          "number": 3
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-30T00:04:23Z",
+          "number": 159
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-30T00:03:18Z",
+          "number": 448
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/oln",
+          "timestamp": "2026-11-29T23:58:56Z",
+          "number": 3
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-29T23:56:06Z",
+          "number": 447
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-29T23:52:56Z",
+          "number": 158
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-29T23:47:34Z",
+          "number": 447
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-29T23:36:06Z",
+          "title": "SCAN: Assisted six-page reference",
+          "number": 446,
+          "url": "https://github.com/mgifford/open-scans/issues/446"
         },
         {
           "type": "delete",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-13T19:29:58Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-29T12:02:08Z"
         },
         {
-          "type": "issue comment",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-13T19:29:57Z",
-          "title": "Bump @hono/node-server from 2.1.3 to 2.1.8 in the npm_and_yarn group across 1 directory",
-          "number": 353,
-          "url": "https://github.com/mgifford/vital-core/pull/353"
+          "type": "commit",
+          "repo": "mgifford/oln",
+          "timestamp": "2026-11-29T11:33:01Z"
         },
         {
-          "type": "pull request",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-13T19:29:56Z",
-          "number": 354
+          "type": "commit",
+          "repo": "mgifford/oln",
+          "timestamp": "2026-11-29T07:36:24Z"
         },
         {
           "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T19:27:57Z",
-          "number": 15
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-29T12:16:42Z",
+          "number": 157
         },
         {
           "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T19:19:29Z",
-          "number": 16
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-29T12:07:51Z",
+          "number": 157
         },
         {
           "type": "pull request",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-13T18:59:00Z",
-          "number": 52
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-29T12:02:40Z",
+          "number": 156
         },
         {
           "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T18:57:29Z",
-          "number": 14
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-29T12:02:05Z",
+          "number": 151
         },
         {
           "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T18:27:41Z",
-          "number": 15
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-29T09:10:21Z",
+          "number": 156
         },
         {
           "type": "pull request",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-13T18:14:23Z",
-          "number": 11
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-29T07:02:06Z",
+          "number": 155
         },
         {
           "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T18:11:43Z",
-          "number": 14
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T17:40:40Z",
-          "number": 13
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T17:24:18Z",
-          "number": 13
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T17:09:52Z",
-          "number": 12
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T17:07:37Z",
-          "number": 12
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-13T16:57:37Z",
-          "number": 52
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T16:56:12Z",
-          "number": 11
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T16:45:28Z",
-          "number": 11
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T16:38:09Z",
-          "number": 10
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T16:24:48Z",
-          "number": 10
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T16:19:27Z",
-          "number": 9
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T16:11:00Z",
-          "number": 9
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T16:05:27Z",
-          "number": 8
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/openacr-release-evidence",
-          "timestamp": "2026-11-13T16:01:29Z",
-          "number": 51
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/open-market-research-mcp",
-          "timestamp": "2026-11-13T16:01:19Z",
-          "number": 10
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-13T16:00:36Z",
-          "number": 7
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-29T07:01:53Z",
+          "number": 154
         }
       ]
     },
     {
-      "date": "2026-11-14",
-      "total": 61,
+      "date": "2026-11-30",
+      "total": 8,
       "byType": {
-        "commit": 10,
-        "delete": 7,
-        "pull request": 39,
-        "create": 4,
-        "public": 1
+        "pull request": 7,
+        "issue": 1
       },
       "byRepo": {
-        "mgifford/vital-core-lgd": 15,
-        "mgifford/vital-core": 12,
-        "mgifford/WCAG_by_Role": 5,
-        "mgifford/vital-core-nsf": 4,
-        "mgifford/Containers-Hamlet": 5,
-        "mgifford/vital-core-data": 3,
-        "mgifford/DiDay": 17
+        "mgifford/open-scans": 4,
+        "mgifford/drupal-core-lab": 2,
+        "mgifford/oln": 2
       },
       "events": [
         {
-          "type": "commit",
-          "repo": "mgifford/vital-core-lgd",
-          "timestamp": "2026-11-14T17:03:40Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-14T16:58:25Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-15T02:23:07Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-15T02:22:54Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf",
-          "timestamp": "2026-11-15T01:55:27Z"
+          "type": "pull request",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-30T07:23:58Z",
+          "number": 454
         },
         {
           "type": "pull request",
-          "repo": "mgifford/Containers-Hamlet",
-          "timestamp": "2026-11-15T02:59:46Z",
-          "number": 2
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-11-15T01:34:59Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-15T02:26:38Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-15T02:23:41Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-11-15T01:18:06Z"
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-30T06:04:13Z",
+          "number": 161
         },
         {
           "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-15T02:33:08Z",
-          "number": 17
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/Containers-Hamlet",
-          "timestamp": "2026-11-15T01:56:02Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-lgd",
-          "timestamp": "2026-11-15T01:08:37Z"
+          "repo": "mgifford/oln",
+          "timestamp": "2026-11-30T05:59:19Z",
+          "number": 5
         },
         {
           "type": "pull request",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-15T02:26:31Z",
-          "number": 36
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-11-30T05:50:20Z",
+          "number": 161
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-30T05:39:32Z",
+          "title": "SCAN: https://openehr.org/",
+          "number": 451,
+          "url": "https://github.com/mgifford/open-scans/issues/451"
         },
         {
           "type": "pull request",
-          "repo": "mgifford/WCAG_by_Role",
-          "timestamp": "2026-11-15T02:24:51Z",
-          "number": 17
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-30T05:39:16Z",
+          "number": 453
         },
         {
           "type": "pull request",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-15T02:19:15Z",
-          "number": 36
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-15T01:43:15Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-15T00:56:24Z"
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-11-30T05:35:31Z",
+          "number": 453
         },
         {
           "type": "pull request",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-15T02:04:47Z",
-          "number": 35
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/Containers-Hamlet",
-          "timestamp": "2026-11-15T02:04:17Z",
-          "number": 1
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/Containers-Hamlet",
-          "timestamp": "2026-11-15T01:56:16Z",
-          "number": 1
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-lgd",
-          "timestamp": "2026-11-15T01:09:45Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-15T01:09:23Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-15T01:55:39Z",
-          "number": 35
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core-nsf",
-          "timestamp": "2026-11-15T01:55:26Z",
-          "number": 17
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core-lgd",
-          "timestamp": "2026-11-15T01:46:53Z",
-          "number": 31
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-15T01:46:31Z",
-          "number": 34
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core-nsf",
-          "timestamp": "2026-11-15T01:44:08Z",
-          "number": 17
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-15T01:43:17Z",
-          "number": 34
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-lgd",
-          "timestamp": "2026-11-15T00:49:24Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-15T00:04:18Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-15T01:18:28Z",
-          "number": 31
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-15T01:11:39Z",
-          "number": 31
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core-lgd",
-          "timestamp": "2026-11-15T01:09:52Z",
-          "number": 31
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-15T01:09:20Z",
-          "number": 359
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core-lgd",
-          "timestamp": "2026-11-15T01:08:35Z",
-          "number": 30
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-15T01:03:07Z",
-          "number": 30
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/vital-core-nsf",
-          "timestamp": "2026-11-15T00:04:50Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-15T00:56:26Z",
-          "number": 30
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core-lgd",
-          "timestamp": "2026-11-15T00:49:37Z",
-          "number": 30
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-15T00:48:25Z",
-          "number": 359
-        },
-        {
-          "type": "public",
-          "repo": "mgifford/Containers-Hamlet",
-          "timestamp": "2026-11-14T16:47:58Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-15T00:21:04Z",
-          "number": 29
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-15T00:14:49Z",
-          "number": 29
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-15T00:04:17Z",
-          "number": 358
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core-lgd",
-          "timestamp": "2026-11-15T00:03:59Z",
-          "number": 29
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core-lgd",
-          "timestamp": "2026-11-14T23:55:23Z",
-          "number": 29
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-14T23:54:33Z",
-          "number": 358
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-14T23:49:09Z",
-          "number": 28
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/DiDay",
-          "timestamp": "2026-11-14T23:42:35Z",
-          "number": 28
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core-lgd",
-          "timestamp": "2026-11-14T17:37:04Z",
-          "number": 28
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core-lgd",
-          "timestamp": "2026-11-14T17:33:00Z",
-          "number": 28
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-11-14T16:48:34Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-14T17:30:48Z",
-          "number": 357
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-14T16:39:50Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core-lgd",
-          "timestamp": "2026-11-14T17:03:39Z",
-          "number": 27
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core-lgd",
-          "timestamp": "2026-11-14T16:57:33Z",
-          "number": 27
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-14T16:55:40Z",
-          "number": 357
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-14T16:39:47Z",
-          "number": 356
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/vital-core",
-          "timestamp": "2026-11-14T16:28:45Z",
-          "number": 356
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/vital-core-lgd",
-          "timestamp": "2026-11-14T15:03:16Z"
+          "repo": "mgifford/oln",
+          "timestamp": "2026-11-30T05:33:50Z",
+          "number": 5
         }
       ]
     }
