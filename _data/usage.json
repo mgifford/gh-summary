@@ -1,94 +1,95 @@
 {
-  "generated": "2026-11-30T07:25:01.988Z",
+  "generated": "2026-12-15T18:59:15.177Z",
   "user": "mgifford",
   "period": {
     "days": 14,
-    "start": "2026-11-16",
-    "end": "2026-11-30"
+    "start": "2026-12-01",
+    "end": "2026-12-15"
   },
   "actions": {
     "available": true,
     "reposChecked": 25,
     "reposWithRuns": 23,
-    "totalRuns": 1363,
+    "totalRuns": 1132,
     "byConclusion": {
-      "success": 1159,
-      "skipped": 54,
-      "cancelled": 37,
-      "failure": 102,
-      "action_required": 5
+      "success": 919,
+      "failure": 74,
+      "skipped": 45,
+      "cancelled": 78,
+      "action_required": 3,
+      "startup_failure": 12
     },
-    "estimatedComputeMinutes": 18085,
+    "estimatedComputeMinutes": 19659,
     "topWorkflows": [
       {
-        "repo": "mgifford/vital-core-nsf",
-        "workflow": "scan",
-        "runs": 75,
-        "successRate": 0.99,
-        "avgDurationSeconds": 161
-      },
-      {
-        "repo": "mgifford/vital-core",
-        "workflow": "scan",
-        "runs": 71,
-        "successRate": 0.96,
-        "avgDurationSeconds": 1150
+        "repo": "mgifford/open-scans",
+        "workflow": "pages build and deployment",
+        "runs": 67,
+        "successRate": 0.09,
+        "avgDurationSeconds": 139
       },
       {
         "repo": "mgifford/oln",
-        "workflow": "Publish public knowledge",
-        "runs": 59,
-        "successRate": 0.88,
-        "avgDurationSeconds": 20
-      },
-      {
-        "repo": "mgifford/drupal-core",
-        "workflow": "Check GitHub Pages Health",
-        "runs": 59,
-        "successRate": 0.98,
-        "avgDurationSeconds": 15
-      },
-      {
-        "repo": "mgifford/blocknote-diff-lab",
-        "workflow": "Page comparison tests",
-        "runs": 50,
-        "successRate": 0.8,
-        "avgDurationSeconds": 85
+        "workflow": "Tests",
+        "runs": 57,
+        "successRate": 1,
+        "avgDurationSeconds": 31
       },
       {
         "repo": "mgifford/drupal-core-lab",
         "workflow": "Check cloud/ is up to date",
-        "runs": 47,
-        "successRate": 1,
-        "avgDurationSeconds": 19
+        "runs": 52,
+        "successRate": 0.96,
+        "avgDurationSeconds": 3606
       },
       {
-        "repo": "mgifford/drupal-core-lab",
-        "workflow": "Lab self-test",
-        "runs": 47,
-        "successRate": 0.94,
-        "avgDurationSeconds": 72
+        "repo": "mgifford/occ",
+        "workflow": "MCP smoke test",
+        "runs": 48,
+        "successRate": 0.92,
+        "avgDurationSeconds": 26
       },
       {
-        "repo": "mgifford/record-a-goose-sighting",
-        "workflow": "Build, test and deploy GitHub Pages",
+        "repo": "mgifford/mgifford.github.io",
+        "workflow": "Deploy Project Atlas to Pages",
         "runs": 41,
-        "successRate": 0.98,
-        "avgDurationSeconds": 258
+        "successRate": 0.73,
+        "avgDurationSeconds": 27
+      },
+      {
+        "repo": "mgifford/mgifford.github.io",
+        "workflow": "Validate Catalog Data",
+        "runs": 40,
+        "successRate": 0.95,
+        "avgDurationSeconds": 113
       },
       {
         "repo": "mgifford/dot-gov-scans",
         "workflow": "Monitor Workflow Health",
-        "runs": 36,
+        "runs": 37,
         "successRate": 0.22,
         "avgDurationSeconds": 4
       },
       {
-        "repo": "mgifford/open-scans",
-        "workflow": "Unit Tests",
+        "repo": "mgifford/drupal-core-lab",
+        "workflow": "Lab self-test",
         "runs": 34,
-        "successRate": 0.76,
-        "avgDurationSeconds": 146
+        "successRate": 0.94,
+        "avgDurationSeconds": 5554
+      },
+      {
+        "repo": "mgifford/record-a-goose-sighting",
+        "workflow": "Build, test and deploy GitHub Pages",
+        "runs": 32,
+        "successRate": 0.88,
+        "avgDurationSeconds": 558
+      },
+      {
+        "repo": "mgifford/occ",
+        "workflow": "Accessibility tests",
+        "runs": 30,
+        "successRate": 0.93,
+        "avgDurationSeconds": 108
       }
     ]
   },
