@@ -12,6 +12,8 @@
     node gh-summary.mjs --user mgifford --include commit,issue,discussion
 */
 
+import { countedFetch, formatRequestSummary } from './lib/github-requests.mjs';
+
 function normalizeDashes(token) {
   return token.replace(/[\u2010-\u2015\u2212\uFE58\uFE63\uFF0D]/g, '-');
 }
@@ -80,7 +82,7 @@ function authHeaders() {
 }
 
 async function ghJson(url) {
-  const res = await fetch(url, { headers: authHeaders() });
+  const res = await countedFetch(url, { headers: authHeaders() });
   if (!res.ok) {
     const text = await res.text();
     throw new Error(`GitHub API ${res.status} for ${url}: ${text}`);
@@ -210,8 +212,10 @@ function detailed(events, tz) {
         console.log('');
       }
     }
+    console.log(formatRequestSummary());
   } catch (err) {
     console.error('Failed:', err?.message || err);
+    console.error(formatRequestSummary());
     process.exit(2);
   }
 })();

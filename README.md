@@ -95,6 +95,39 @@ The GitHub Actions workflow automatically runs on:
 
 The workflow generates fresh activity data and commits it to the `_data/` directory, which automatically updates your GitHub Pages site.
 
+Every run ends with a summary of the GitHub API requests it made (by host and method) and the
+lowest rate limit it saw, for example:
+
+```
+[gh-summary] 3 requests this run: api.github.com GET 3
+[gh-summary] Rate limit api.github.com core: 4997 of 5000 left, resets 2026-12-19T15:00:00.000Z
+```
+
+This is also printed by the CLI tools. It contains no tokens or private repository names.
+
+### Contributions summary via GraphQL (opt-in prototype)
+
+`generate-data.mjs` can additionally write `_data/contributions.json` from GitHub's GraphQL
+`contributionsCollection`. Unlike the Events API's rolling window of about 300 public events, it
+covers a requested date range. It is not used by the web interface yet.
+
+Enable it locally with the `GH_SUMMARY_CONTRIBUTIONS` environment variable:
+
+```bash
+GH_SUMMARY_CONTRIBUTIONS=1 node generate-data.mjs
+```
+
+The **Generate activity data** workflow sets `GH_SUMMARY_CONTRIBUTIONS: '1'` on that step; remove
+it there to turn the summary off.
+
+The file contains aggregate counts only: contributions per day, totals for commits, issues, pull
+requests and pull request reviews, and those counts per repository. Private repositories are
+aggregated under `private-repos` and never named. Including private contributions requires a token
+belonging to the tracked user with the `read:user` scope; the workflow's default `GITHUB_TOKEN` is
+not that token. This data does not include comments, discussions, wiki edits, releases or commit
+messages — `activity.json` is unchanged. If the query fails, a warning is logged and only
+`activity.json` is written.
+
 ## CLI Usage
 
 ### User Activity Summary
