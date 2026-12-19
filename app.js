@@ -3,6 +3,7 @@
 // Configuration
 const API_BASE = 'https://api.github.com';
 const DATA_DIR = '_data';
+const LAST_QUERY_STORAGE_KEY = 'gh-summary:last-query:v1';
 
 // State
 let cachedActivity = null;
@@ -198,22 +199,61 @@ function displayDailyTimeline(dailyActivity, containerId = 'daily-timeline') {
 // Setup query form for other users
 function setupQueryForm() {
     const form = document.getElementById('query-form');
-    
-    // Set default date values
+    const usernameInput = document.getElementById('query-username');
     const toDateInput = document.getElementById('query-date-to');
     const fromDateInput = document.getElementById('query-date-from');
-    
-    // Set "to" date as today
-    toDateInput.value = new Date().toISOString().split('T')[0];
-    
-    // Set "from" date as 14 days ago
-    const fourteenDaysAgo = new Date();
-    fourteenDaysAgo.setDate(fourteenDaysAgo.getDate() - 14);
-    fromDateInput.value = fourteenDaysAgo.toISOString().split('T')[0];
-    
+    const monthInput = document.getElementById('period-month');
+    const clearButton = document.getElementById('clear-saved-query');
+    const status = document.getElementById('saved-query-status');
+
+    function setCurrentPeriod() {
+        const period = getHalfMonthPeriod(new Date());
+        fromDateInput.value = period.from;
+        toDateInput.value = period.to;
+        if (monthInput) monthInput.value = `${period.year}-${String(period.month).padStart(2, '0')}`;
+    }
+
+    function showClearButton(visible) {
+        if (clearButton) clearButton.hidden = !visible;
+    }
+
+    // Default to the half-month period containing today: 1–15 or 16–end.
+    setCurrentPeriod();
+
+    // Restore the last query saved in this browser, unless the URL names a
+    // user (a shared link is more specific than the saved query).
+    const saved = readLastQuery();
+    if (saved && !new URLSearchParams(window.location.search).has('u')) {
+        usernameInput.value = saved.username;
+        if (saved.from) fromDateInput.value = saved.from;
+        if (saved.to) toDateInput.value = saved.to;
+        syncPeriodMonth();
+        showClearButton(true);
+    }
+
+    // Fill the From and To dates from the chosen month and half.
+    document.querySelectorAll('[data-period-half]').forEach((button) => {
+        button.addEventListener('click', () => {
+            const match = /^(\d{4})-(\d{2})$/.exec(monthInput ? monthInput.value : '');
+            const today = new Date();
+            const year = match ? Number(match[1]) : today.getFullYear();
+            const month = match ? Number(match[2]) : today.getMonth() + 1;
+            if (month < 1 || month > 12) {
+                setCurrentPeriod();
+                return;
+            }
+            const range = getHalfMonthRange(year, month, button.dataset.periodHalf === '2' ? 2 : 1);
+            fromDateInput.value = range.from;
+            toDateInput.value = range.to;
+        });
+    });
+
+    // Keep the month field in step when a date is edited by hand.
+    fromDateInput.addEventListener('change', syncPeriodMonth);
+
     form.addEventListener('submit', async (e) => {
         e.preventDefault();
-        const username = document.getElementById('query-username').value.trim();
+        const username = usernameInput.value.trim();
         const fromDate = fromDateInput.value;
         const toDate = toDateInput.value;
         
@@ -225,9 +265,23 @@ function setupQueryForm() {
             if (toDate) url.searchParams.set('to', toDate);
             window.history.pushState({}, '', url);
 
+            if (saveLastQuery(username, fromDate, toDate)) {
+                showClearButton(true);
+                if (status) status.textContent = 'Query saved in this browser.';
+            }
+
             await queryUser(username, fromDate, toDate);
         }
     });
+
+    if (clearButton) {
+        clearButton.addEventListener('click', () => {
+            clearLastQuery();
+            showClearButton(false);
+            if (status) status.textContent = 'Saved query cleared.';
+            usernameInput.focus();
+        });
+    }
 }
 
 // Check URL parameters on page load
@@ -247,6 +301,7 @@ function checkUrlParameters() {
         const toParam = urlParams.get('to');
         if (fromParam) document.getElementById('query-date-from').value = fromParam;
         if (toParam) document.getElementById('query-date-to').value = toParam;
+        syncPeriodMonth();
         
         // Get date values (from URL params or form defaults)
         const fromDate = document.getElementById('query-date-from').value;
@@ -641,6 +696,81 @@ async function displayOpenContributions(topRepos, containerId) {
         </p>
         ${found.map(r => renderOpenContributionCard(r.repo, r.data)).join('')}
     `;
+}
+
+// ── Half-month periods and saved query ──────────────────────────────────────
+
+// Inclusive dates for one half of a month: 1st–15th or 16th–last day.
+function getHalfMonthRange(year, month, half) {
+    const mm = String(month).padStart(2, '0');
+    if (half === 1) {
+        return { from: `${year}-${mm}-01`, to: `${year}-${mm}-15` };
+    }
+    const lastDay = new Date(year, month, 0).getDate();
+    return { from: `${year}-${mm}-16`, to: `${year}-${mm}-${String(lastDay).padStart(2, '0')}` };
+}
+
+// The half-month period containing `date`, in the visitor's local time.
+function getHalfMonthPeriod(date) {
+    const year = date.getFullYear();
+    const month = date.getMonth() + 1;
+    const half = date.getDate() <= 15 ? 1 : 2;
+    return { year, month, half, ...getHalfMonthRange(year, month, half) };
+}
+
+// Keep the month field in step with the From date.
+function syncPeriodMonth() {
+    const monthInput = document.getElementById('period-month');
+    const fromDateInput = document.getElementById('query-date-from');
+    if (!monthInput || !fromDateInput) return;
+    const match = /^(\d{4})-(\d{2})/.exec(fromDateInput.value);
+    if (match) monthInput.value = `${match[1]}-${match[2]}`;
+}
+
+function isValidStoredDate(value) {
+    return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && parseDateLocal(value) !== null;
+}
+
+// Only use the small, known shape we write ourselves.
+function isValidLastQuery(value) {
+    if (!value || typeof value !== 'object' || Array.isArray(value)) return false;
+    if (typeof value.username !== 'string' || !value.username.trim()) return false;
+    if (value.from !== '' && !isValidStoredDate(value.from)) return false;
+    if (value.to !== '' && !isValidStoredDate(value.to)) return false;
+    if (value.from && value.to && value.from > value.to) return false;
+    return true;
+}
+
+function readLastQuery() {
+    try {
+        const raw = window.localStorage.getItem(LAST_QUERY_STORAGE_KEY);
+        if (!raw) return null;
+        const saved = JSON.parse(raw);
+        return isValidLastQuery(saved) ? { ...saved, username: saved.username.trim() } : null;
+    } catch {
+        return null;
+    }
+}
+
+function saveLastQuery(username, fromDate, toDate) {
+    try {
+        window.localStorage.setItem(
+            LAST_QUERY_STORAGE_KEY,
+            JSON.stringify({ username: username.trim(), from: fromDate || '', to: toDate || '' })
+        );
+        return true;
+    } catch {
+        return false;
+    }
+}
+
+function clearLastQuery() {
+    try {
+        window.localStorage.removeItem(LAST_QUERY_STORAGE_KEY);
+        return true;
+    } catch {
+        return false;
+    }
 }
 
 // ── Utility functions ──────────────────────────────────────────────────────────

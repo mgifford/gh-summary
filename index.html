@@ -53,12 +53,13 @@
             <section id="query-section">
                 <h2>Query Another User</h2>
                 <p class="info-text">
-                    Enter any GitHub username to view their public activity. 
-                    Data is fetched in real-time and not stored.
+                    Enter any GitHub username to view their public activity. Data is fetched in real time.
+                    Your last query and date range are saved in this browser only.
                 </p>
                 
                 <form id="query-form">
                     <div class="form-group">
+                        <label for="query-username" class="visually-hidden">GitHub username</label>
                         <input 
                             type="text" 
                             id="query-username" 
@@ -82,8 +83,22 @@
                             placeholder="End date"
                         >
                     </div>
+                    <fieldset class="period-group">
+                        <legend>Half-month period</legend>
+                        <div class="period-controls">
+                            <label for="period-month">Month</label>
+                            <input type="month" id="period-month">
+                            <button type="button" data-period-half="1">1 to 15</button>
+                            <button type="button" data-period-half="2">16 to end</button>
+                        </div>
+                    </fieldset>
                 </form>
-                
+
+                <div class="saved-query-row">
+                    <button type="button" id="clear-saved-query" class="link-button" hidden>Clear saved query</button>
+                    <p id="saved-query-status" class="saved-query-status" role="status"></p>
+                </div>
+
                 <div id="query-results" class="hidden">
                     <h3>Activity for <span id="queried-username"></span></h3>
                     <div id="query-loading" class="loading hidden">

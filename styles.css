@@ -307,6 +307,97 @@ button[type="submit"]:active {
     transform: scale(0.98);
 }
 
+
+/* Half-month period presets */
+.period-group {
+    border: 0;
+    padding: 0;
+    margin: 0 0 15px;
+}
+
+.period-group legend {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-bottom: 6px;
+}
+
+.period-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+}
+
+.period-controls label {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.period-controls input[type="month"] {
+    padding: 10px 12px;
+    border: 2px solid var(--border);
+    border-radius: 6px;
+    font-size: 0.95rem;
+    font-family: inherit;
+}
+
+.period-controls button {
+    min-height: 44px;
+    padding: 10px 14px;
+    border: 2px solid var(--border);
+    border-radius: 6px;
+    background: var(--surface);
+    color: var(--text);
+    font-size: 0.95rem;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.period-controls button:hover {
+    background: #eaeef2;
+}
+
+.period-controls input[type="month"]:focus-visible,
+.period-controls button:focus-visible,
+.link-button:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 2px;
+}
+
+.saved-query-row {
+    margin: -15px 0 30px;
+}
+
+.saved-query-status {
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    margin-top: 8px;
+}
+
+.link-button {
+    padding: 4px 0;
+    border: 0;
+    background: none;
+    color: var(--primary-color);
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
 /* Query Results */
 #query-results {
     margin-top: 30px;
