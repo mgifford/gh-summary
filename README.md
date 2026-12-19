@@ -202,5 +202,8 @@ Wednesday 2025-08-13
 - If you are very active, events older than that may not be available even within the chosen `--days` range
 - Commit messages are truncated to the first line
 
+## Related Links
+- See [GH Summary](https://github.com/mgifford/gh-summary) a way to see user-level contributions
+
 ## License
 GPL3+
