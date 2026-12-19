@@ -1,95 +1,95 @@
 {
-  "generated": "2026-12-15T18:59:15.177Z",
+  "generated": "2026-12-19T15:40:00.265Z",
   "user": "mgifford",
   "period": {
     "days": 14,
-    "start": "2026-12-01",
-    "end": "2026-12-15"
+    "start": "2026-12-05",
+    "end": "2026-12-19"
   },
   "actions": {
     "available": true,
     "reposChecked": 25,
     "reposWithRuns": 23,
-    "totalRuns": 1132,
+    "totalRuns": 1314,
     "byConclusion": {
-      "success": 919,
+      "success": 1156,
+      "cancelled": 15,
       "failure": 74,
-      "skipped": 45,
-      "cancelled": 78,
-      "action_required": 3,
-      "startup_failure": 12
+      "skipped": 36,
+      "startup_failure": 22,
+      "action_required": 2
     },
-    "estimatedComputeMinutes": 19659,
+    "estimatedComputeMinutes": 17086,
     "topWorkflows": [
       {
-        "repo": "mgifford/open-scans",
-        "workflow": "pages build and deployment",
+        "repo": "mgifford/vital-core-nsf",
+        "workflow": "scan",
+        "runs": 73,
+        "successRate": 1,
+        "avgDurationSeconds": 177
+      },
+      {
+        "repo": "mgifford/accessibility-skills",
+        "workflow": "CI",
         "runs": 67,
-        "successRate": 0.09,
-        "avgDurationSeconds": 139
+        "successRate": 0.99,
+        "avgDurationSeconds": 45
       },
       {
         "repo": "mgifford/oln",
         "workflow": "Tests",
-        "runs": 57,
+        "runs": 54,
         "successRate": 1,
-        "avgDurationSeconds": 31
-      },
-      {
-        "repo": "mgifford/drupal-core-lab",
-        "workflow": "Check cloud/ is up to date",
-        "runs": 52,
-        "successRate": 0.96,
-        "avgDurationSeconds": 3606
+        "avgDurationSeconds": 36
       },
       {
         "repo": "mgifford/occ",
         "workflow": "MCP smoke test",
-        "runs": 48,
-        "successRate": 0.92,
-        "avgDurationSeconds": 26
-      },
-      {
-        "repo": "mgifford/mgifford.github.io",
-        "workflow": "Deploy Project Atlas to Pages",
-        "runs": 41,
-        "successRate": 0.73,
-        "avgDurationSeconds": 27
-      },
-      {
-        "repo": "mgifford/mgifford.github.io",
-        "workflow": "Validate Catalog Data",
-        "runs": 40,
-        "successRate": 0.95,
-        "avgDurationSeconds": 113
-      },
-      {
-        "repo": "mgifford/dot-gov-scans",
-        "workflow": "Monitor Workflow Health",
         "runs": 37,
-        "successRate": 0.22,
-        "avgDurationSeconds": 4
-      },
-      {
-        "repo": "mgifford/drupal-core-lab",
-        "workflow": "Lab self-test",
-        "runs": 34,
-        "successRate": 0.94,
-        "avgDurationSeconds": 5554
+        "successRate": 0.97,
+        "avgDurationSeconds": 35
       },
       {
         "repo": "mgifford/record-a-goose-sighting",
         "workflow": "Build, test and deploy GitHub Pages",
-        "runs": 32,
-        "successRate": 0.88,
-        "avgDurationSeconds": 558
+        "runs": 36,
+        "successRate": 0.89,
+        "avgDurationSeconds": 603
       },
       {
-        "repo": "mgifford/occ",
-        "workflow": "Accessibility tests",
+        "repo": "mgifford/dot-gov-scans",
+        "workflow": "Monitor Workflow Health",
+        "runs": 34,
+        "successRate": 0.29,
+        "avgDurationSeconds": 5
+      },
+      {
+        "repo": "mgifford/open-scans",
+        "workflow": "Accessibility Trend Analysis",
+        "runs": 33,
+        "successRate": 0.97,
+        "avgDurationSeconds": 88
+      },
+      {
+        "repo": "mgifford/dpg-dpi-govstack-map",
+        "workflow": "Dependency Scan",
         "runs": 30,
+        "successRate": 0.97,
+        "avgDurationSeconds": 53
+      },
+      {
+        "repo": "mgifford/open-scans",
+        "workflow": "Scan Timed Issues (WEEKLY, MONTHLY, etc.)",
+        "runs": 30,
+        "successRate": 1,
+        "avgDurationSeconds": 211
+      },
+      {
+        "repo": "mgifford/dpg-dpi-govstack-map",
+        "workflow": "Accessibility and Quality Audits",
+        "runs": 29,
         "successRate": 0.93,
-        "avgDurationSeconds": 108
+        "avgDurationSeconds": 403
       }
     ]
   },
