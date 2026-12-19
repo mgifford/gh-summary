@@ -12,6 +12,8 @@
     node gh-org-summary.mjs --org civicactions --include commit,issue,discussion
 */
 
+import { countedFetch, formatRequestSummary } from './lib/github-requests.mjs';
+
 function normalizeDashes(token) {
   return token.replace(/[\u2010-\u2015\u2212\uFE58\uFE63\uFF0D]/g, '-');
 }
@@ -105,7 +107,7 @@ function authHeaders() {
 
 async function ghJson(url, silent = false) {
   try {
-    const res = await fetch(url, { headers: authHeaders() });
+    const res = await countedFetch(url, { headers: authHeaders() });
     if (!res.ok) {
       if (res.status === 403 || res.status === 401) {
         if (!silent) {
@@ -173,7 +175,7 @@ async function fetchOrgTeamMembers(org) {
 
 async function fetchWebPage(url) {
   try {
-    const response = await fetch(url);
+    const response = await countedFetch(url);
     return await response.text();
   } catch (err) {
     console.warn(`Warning: Failed to fetch webpage ${url}: ${err.message}`);
@@ -506,9 +508,11 @@ function detailed(events, tz) {
       .forEach(([repo, count]) => {
         console.log(`  ${repo}: ${count} events`);
       });
-    
+
+    console.log(formatRequestSummary());
   } catch (err) {
     console.error('Failed:', err?.message || err);
+    console.error(formatRequestSummary());
     process.exit(2);
   }
 })();

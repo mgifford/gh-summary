@@ -62,6 +62,10 @@ jobs:
       - name: Generate activity data
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Opt-in GraphQL contributions summary. With GITHUB_TOKEN this
+          # includes public counts only; a user-owned PAT with read:user is
+          # needed for private contribution counts.
+          GH_SUMMARY_CONTRIBUTIONS: '1'
         run: |
           node generate-data.mjs
       

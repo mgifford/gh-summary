@@ -8,6 +8,7 @@
 */
 
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs';
+import { countedFetch, formatRequestSummary } from './lib/github-requests.mjs';
 
 // Simple YAML parser (minimal implementation for this use case)
 function parseSimpleYaml(yamlString) {
@@ -84,7 +85,7 @@ function authHeaders() {
 }
 
 async function ghFetch(url) {
-  const res = await fetch(url, { headers: authHeaders() });
+  const res = await countedFetch(url, { headers: authHeaders() });
   return { status: res.status, ok: res.ok, data: res.ok ? await res.json() : null };
 }
 
@@ -361,9 +362,11 @@ async function fetchProjects(username) {
     const outputPath = `${dataDir}/usage.json`;
     writeFileSync(outputPath, JSON.stringify(output, null, 2));
     console.log(`\nUsage data written to ${outputPath}`);
+    console.log(formatRequestSummary());
 
   } catch (err) {
     console.error('Failed:', err?.message || err);
+    console.error(formatRequestSummary());
     process.exit(2);
   }
 })();

@@ -7,6 +7,8 @@
 */
 
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'fs';
+import { countedFetch, formatRequestSummary } from './lib/github-requests.mjs';
+import { fetchContributions } from './lib/github-contributions.mjs';
 
 // Simple YAML parser (minimal implementation for this use case)
 function parseSimpleYaml(yamlString) {
@@ -69,6 +71,7 @@ const INCLUDE_PRIVATE = config.activity?.include_private_stats || false;
 const INCLUDE_TYPES = config.activity?.include_types || null;
 const TZ = config.schedule?.timezone || 'America/Toronto';
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN || '';
+const CONTRIBUTIONS_ENABLED = process.env.GH_SUMMARY_CONTRIBUTIONS === '1';
 const API = 'https://api.github.com';
 
 console.log(`Generating activity data for user: ${USER}`);
@@ -92,7 +95,7 @@ function authHeaders() {
 }
 
 async function ghJson(url) {
-  const res = await fetch(url, { headers: authHeaders() });
+  const res = await countedFetch(url, { headers: authHeaders() });
   if (!res.ok) {
     const text = await res.text();
     throw new Error(`GitHub API ${res.status} for ${url}: ${text}`);
@@ -266,6 +269,47 @@ function processEvents(events, tz, aggregateOnly) {
   };
 }
 
+// Opt-in prototype: aggregate contribution counts from GitHub's GraphQL
+// contributionsCollection. A failure here never stops the activity data from
+// being written.
+async function writeContributions(token) {
+  const to = new Date();
+  const from = new Date(to.getTime() - DAYS * 24 * 60 * 60 * 1000);
+  const fromIso = from.toISOString();
+  const toIso = to.toISOString();
+
+  const result = await fetchContributions(USER, { token, from: fromIso, to: toIso });
+  if (result.status === 'not_found') {
+    console.warn(`Contributions summary skipped: GitHub user '${USER}' was not found`);
+    return;
+  }
+  if (result.status !== 'ok') {
+    console.warn(`Contributions summary skipped (${result.reason}); activity.json is unaffected`);
+    return;
+  }
+
+  const output = {
+    user: USER,
+    generated: toIso,
+    period: { days: DAYS, start: fromIso.slice(0, 10), end: toIso.slice(0, 10) },
+    source: 'GitHub GraphQL contributionsCollection',
+    ...result.data
+  };
+
+  writeFileSync(`${dataDir}/contributions.json`, JSON.stringify(output, null, 2));
+  console.log(`Contributions summary written to ${dataDir}/contributions.json`);
+
+  const s = result.data.summary;
+  console.log(
+    `  ${s.totalContributions} contributions: ${s.commitContributions} commits, ` +
+      `${s.issueContributions} issues, ${s.pullRequestContributions} pull requests, ` +
+      `${s.pullRequestReviewContributions} reviews`
+  );
+  if (s.restrictedContributions > 0) {
+    console.log(`  ${s.restrictedContributions} contributed to private repositories (aggregated)`);
+  }
+}
+
 // Main execution
 (async function main() {
   try {
@@ -291,7 +335,16 @@ function processEvents(events, tz, aggregateOnly) {
     };
     writeFileSync(`${dataDir}/metadata.json`, JSON.stringify(metadata, null, 2));
     console.log(`Metadata written to ${dataDir}/metadata.json`);
-    
+
+    if (CONTRIBUTIONS_ENABLED) {
+      console.log('\nFetching contributions summary via GraphQL...');
+      try {
+        await writeContributions(GITHUB_TOKEN);
+      } catch (err) {
+        console.warn(`Contributions summary skipped (${err?.message || err}); activity.json is unaffected`);
+      }
+    }
+
     console.log('\nSummary:');
     console.log(`  Total events: ${data.summary.totalEvents}`);
     console.log(`  Days with activity: ${data.summary.totalDaysWithActivity}`);
@@ -300,9 +353,10 @@ function processEvents(events, tz, aggregateOnly) {
     data.summary.topRepositories.forEach((r, i) => {
       console.log(`  ${i + 1}. ${r.repo}: ${r.count} events`);
     });
-    
+    console.log(formatRequestSummary());
   } catch (err) {
     console.error('Failed:', err?.message || err);
+    console.error(formatRequestSummary());
     process.exit(2);
   }
 })();
