@@ -203,7 +203,7 @@ Wednesday 2025-08-13
 - Commit messages are truncated to the first line
 
 ## Related Links
-- See [GH Summary](https://github.com/mgifford/gh-summary) a way to see user-level contributions
+- See https://github.com/mgifford/gh-open-dash a way to see organization-level contributions
 
 ## License
 GPL3+
