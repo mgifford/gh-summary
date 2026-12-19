@@ -240,5 +240,9 @@ Wednesday 2025-08-13
 ## Related Links
 - See https://github.com/mgifford/gh-open-dash a way to see organization-level contributions
 
+## Lessons learned
+
+Durable project lessons are recorded in [docs/lessons](docs/lessons/README.md).
+
 ## License
 GPL3+

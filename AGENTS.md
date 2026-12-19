@@ -25,3 +25,4 @@ Security must be considered for every meaningful change, especially changes touc
 - `CONTRIBUTING.md` (Privacy and Security Guidelines)
 - `API-LIMITATIONS.md`
 - `SBOM.md`
+- `docs/lessons/README.md` (durable lessons and how to record them)
