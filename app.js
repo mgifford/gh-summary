@@ -3,13 +3,13 @@
 import {
     buildAsOfResultHtml,
     buildAsOfViews,
+    buildDetailsHtml,
     clearLastQuery,
     escapeHtml,
     formatDateInTimeZone,
     formatDateWithDayOfWeek,
     formatDateTime,
     formatLocalDate,
-    formatZonedDateTime,
     getAsOfPeriod,
     getEffectiveTimeZone,
     getHalfMonthPeriod,
@@ -19,6 +19,7 @@ import {
     parseDateLocal,
     processEventsForDisplay,
     readLastQuery,
+    safeUrl,
     saveLastQuery
 } from './lib/activity-views.js';
 
@@ -579,46 +580,6 @@ function renderAsOfResults(view) {
     }
 }
 
-// Build the details section HTML
-function buildDetailsHtml(startDate, endDate, daysDiff, totalFetched, pagesUsed, matchedCount, isPartial, atLimit = false, context = {}) {
-    const partialNote = isPartial ? ' <em>(loading more…)</em>' : '';
-    const contextLines = [
-        context.timeZone
-            ? `<p><strong>Time zone:</strong> ${escapeHtml(context.timeZone)}</p>`
-            : '',
-        context.fetchedAt
-            ? `<p><strong>Data fetched:</strong> ${escapeHtml(formatZonedDateTime(context.fetchedAt, context.timeZone))}</p>`
-            : ''
-    ].join('\n            ');
-    const limitBanner = atLimit ? `
-        <div class="limit-warning">
-            <strong>⚠️ GitHub API limit reached:</strong> The GitHub public events API only returns your ~300 most recent public events.
-            Results shown are <strong>incomplete</strong> — earlier activity within the requested date range could not be retrieved, not because nothing happened, but because older events are no longer available via this API.
-            To see earlier activity, try a shorter or more recent date range.
-        </div>` : '';
-    return `
-        <div class="date-range-info">
-            <p><strong>Date Range:</strong> ${startDate.toLocaleDateString()} to ${endDate.toLocaleDateString()} (${daysDiff} days)</p>
-            <p class="debug-info">Fetched ${totalFetched} event(s) across ${pagesUsed} page(s); ${matchedCount} matched the date range.${partialNote}</p>
-            ${contextLines}
-            ${limitBanner}
-        </div>
-        <div class="chart-section">
-            <h4>Activity by Type</h4>
-            <div id="query-type-chart" class="chart"></div>
-        </div>
-        <div class="chart-section">
-            <h4>Top Repositories</h4>
-            <div id="query-repo-chart" class="chart"></div>
-        </div>
-        <div class="daily-activity">
-            <h4>Daily Activity</h4>
-            <div id="query-daily-timeline"></div>
-        </div>
-        <div id="query-open-contributions" class="open-contributions hidden"></div>
-    `;
-}
-
 // Fetch public events from GitHub API
 async function fetchPublicEvents(username, startDate, endDate, onPageFetched = null) {
     const perPage = 100;
@@ -704,16 +665,6 @@ async function fetchPublicEvents(username, startDate, endDate, onPageFetched = n
 }
 
 // ── Open Contributions Descriptor support ─────────────────────────────────────
-
-// Only allow http/https URLs to prevent javascript: protocol injection
-function safeUrl(url) {
-    try {
-        const u = new URL(url);
-        return (u.protocol === 'http:' || u.protocol === 'https:') ? url : '#';
-    } catch {
-        return '#';
-    }
-}
 
 // Fetch .well-known/open-contributions.json from a GitHub repository
 async function fetchOpenContributions(repoFullName) {

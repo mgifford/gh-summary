@@ -3,9 +3,8 @@
  *   parseDateLocal, safeUrl, classifyEvent, processEventsForDisplay,
  *   formatDateWithDayOfWeek, formatDateTime, buildDetailsHtml
  *
- * The date/event helpers are imported from lib/activity-views.js (the module
- * app.js imports). safeUrl and buildDetailsHtml still live in app.js and are
- * copied here for the isolated DOM-free tests.
+ * These are imported from lib/activity-views.js, the shared module app.js
+ * imports, rather than copied into the test file.
  *
  * escapeHtml and DOM-dependent rendering functions (displaySummaryStats,
  * displayDailyTimeline, renderOpenContributionCard, etc.) are not tested
@@ -16,49 +15,19 @@ import { describe, it } from 'node:test';
 import { strictEqual, deepStrictEqual, ok } from 'node:assert';
 
 import {
+  buildDetailsHtml,
   classifyEvent,
   formatDateWithDayOfWeek,
   formatDateTime,
   parseDateLocal,
-  processEventsForDisplay
+  processEventsForDisplay,
+  safeUrl
 } from '../lib/activity-views.js';
-
-function safeUrl(url) {
-  try {
-    const u = new URL(url);
-    return (u.protocol === 'http:' || u.protocol === 'https:') ? url : '#';
-  } catch {
-    return '#';
-  }
-}
 
 // Use UTC explicitly so the date-bucket tests do not depend on the machine's
 // time zone (the page passes its displayed zone instead).
 function processEventsForDisplayUtc(events, username, days) {
   return processEventsForDisplay(events, username, days, 'UTC');
-}
-
-function buildDetailsHtml(startDate, endDate, daysDiff, totalFetched, pagesUsed, matchedCount, isPartial) {
-  const partialNote = isPartial ? ' <em>(loading more…)</em>' : '';
-  return `
-        <div class="date-range-info">
-            <p><strong>Date Range:</strong> ${startDate.toLocaleDateString()} to ${endDate.toLocaleDateString()} (${daysDiff} days)</p>
-            <p class="debug-info">Fetched ${totalFetched} event(s) across ${pagesUsed} page(s); ${matchedCount} matched the date range.${partialNote}</p>
-        </div>
-        <div class="chart-section">
-            <h4>Activity by Type</h4>
-            <div id="query-type-chart" class="chart"></div>
-        </div>
-        <div class="chart-section">
-            <h4>Top Repositories</h4>
-            <div id="query-repo-chart" class="chart"></div>
-        </div>
-        <div class="daily-activity">
-            <h4>Daily Activity</h4>
-            <div id="query-daily-timeline"></div>
-        </div>
-        <div id="query-open-contributions" class="open-contributions hidden"></div>
-    `;
 }
 
 // ── Tests ────────────────────────────────────────────────────────────────────
