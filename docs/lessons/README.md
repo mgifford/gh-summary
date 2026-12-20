@@ -6,7 +6,7 @@ This is the durable record of practices learned while building `gh-summary`. A l
 
 | Record | Scope |
 | --- | --- |
-| [2026-12](2026-12.md) | Request accounting, the GraphQL contributions snapshot, and half-month time-tracking state (December 2026) |
+| [2026-12](2026-12.md) | Request accounting, the GraphQL contributions snapshot, half-month time-tracking state and the "View as of" selected-day view (December 2026) |
 
 ## Recording a lesson
 

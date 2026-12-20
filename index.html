@@ -54,7 +54,7 @@
                 <h2>Query Another User</h2>
                 <p class="info-text">
                     Enter any GitHub username to view their public activity. Data is fetched in real time.
-                    Your last query and date range are saved in this browser only.
+                    Your last query and date range are saved in this browser only. Days use your browser's time zone.
                 </p>
                 
                 <form id="query-form">
@@ -92,6 +92,16 @@
                             <button type="button" data-period-half="2">16 to end</button>
                         </div>
                     </fieldset>
+                    <div class="as-of-group">
+                        <div class="as-of-controls">
+                            <label for="query-as-of">View as of date</label>
+                            <input type="date" id="query-as-of" aria-describedby="as-of-help">
+                            <p id="as-of-help" class="field-hint">
+                                Shows that day and its half-month period up to and including it.
+                                Editing From or To uses a plain date range instead.
+                            </p>
+                        </div>
+                    </div>
                 </form>
 
                 <div class="saved-query-row">
@@ -130,6 +140,6 @@
         </footer>
     </div>
 
-    <script src="app.js"></script>
+    <script type="module" src="app.js"></script>
 </body>
 </html>

@@ -1,89 +1,24 @@
 /**
- * Tests for the half-month date helpers and the saved-query storage in app.js:
- *   getHalfMonthRange, getHalfMonthPeriod, isValidLastQuery, readLastQuery,
- *   saveLastQuery, clearLastQuery
+ * Tests for the half-month date helpers and saved-query storage.
  *
- * The functions are copied from app.js, as the other app.js tests do, so they
- * can be tested without a DOM.
+ * These functions are imported from lib/activity-views.js, the shared module
+ * app.js imports, so the tests exercise production code instead of copies.
  */
 
 import { describe, it, beforeEach } from 'node:test';
 import { strictEqual, deepStrictEqual, ok } from 'node:assert';
 
-const LAST_QUERY_STORAGE_KEY = 'gh-summary:last-query:v1';
+import {
+    LAST_QUERY_STORAGE_KEY,
+    clearLastQuery,
+    getHalfMonthPeriod,
+    getHalfMonthRange,
+    isValidLastQuery,
+    readLastQuery,
+    saveLastQuery
+} from '../lib/activity-views.js';
 
-function parseDateLocal(dateStr) {
-    if (!dateStr || typeof dateStr !== 'string') return null;
-    const parts = dateStr.split('-').map(Number);
-    if (parts.length !== 3 || parts.some(isNaN)) return null;
-    const [year, month, day] = parts;
-    return new Date(year, month - 1, day);
-}
-
-// ── Copied from app.js ───────────────────────────────────────────────────────
-
-function getHalfMonthRange(year, month, half) {
-    const mm = String(month).padStart(2, '0');
-    if (half === 1) {
-        return { from: `${year}-${mm}-01`, to: `${year}-${mm}-15` };
-    }
-    const lastDay = new Date(year, month, 0).getDate();
-    return { from: `${year}-${mm}-16`, to: `${year}-${mm}-${String(lastDay).padStart(2, '0')}` };
-}
-
-function getHalfMonthPeriod(date) {
-    const year = date.getFullYear();
-    const month = date.getMonth() + 1;
-    const half = date.getDate() <= 15 ? 1 : 2;
-    return { year, month, half, ...getHalfMonthRange(year, month, half) };
-}
-
-function isValidStoredDate(value) {
-    return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && parseDateLocal(value) !== null;
-}
-
-function isValidLastQuery(value) {
-    if (!value || typeof value !== 'object' || Array.isArray(value)) return false;
-    if (typeof value.username !== 'string' || !value.username.trim()) return false;
-    if (value.from !== '' && !isValidStoredDate(value.from)) return false;
-    if (value.to !== '' && !isValidStoredDate(value.to)) return false;
-    if (value.from && value.to && value.from > value.to) return false;
-    return true;
-}
-
-function readLastQuery() {
-    try {
-        const raw = window.localStorage.getItem(LAST_QUERY_STORAGE_KEY);
-        if (!raw) return null;
-        const saved = JSON.parse(raw);
-        return isValidLastQuery(saved) ? { ...saved, username: saved.username.trim() } : null;
-    } catch {
-        return null;
-    }
-}
-
-function saveLastQuery(username, fromDate, toDate) {
-    try {
-        window.localStorage.setItem(
-            LAST_QUERY_STORAGE_KEY,
-            JSON.stringify({ username: username.trim(), from: fromDate || '', to: toDate || '' })
-        );
-        return true;
-    } catch {
-        return false;
-    }
-}
-
-function clearLastQuery() {
-    try {
-        window.localStorage.removeItem(LAST_QUERY_STORAGE_KEY);
-        return true;
-    } catch {
-        return false;
-    }
-}
-
-// ── A fake window.localStorage for the storage tests ────────────────────────
+// ── A fake localStorage for the storage tests ─────────────────────────────
 
 function makeStorage() {
     const values = new Map();
@@ -95,10 +30,15 @@ function makeStorage() {
     };
 }
 
-const window = { localStorage: makeStorage() };
+let fakeStorage = makeStorage();
+Object.defineProperty(globalThis, 'localStorage', {
+    configurable: true,
+    get: () => fakeStorage,
+    set: (value) => { fakeStorage = value; }
+});
 
 beforeEach(() => {
-    window.localStorage = makeStorage();
+    fakeStorage = makeStorage();
 });
 
 describe('getHalfMonthRange', () => {
@@ -220,13 +160,13 @@ describe('readLastQuery / saveLastQuery / clearLastQuery', () => {
     });
 
     it('ignores corrupt or unexpected stored values', () => {
-        window.localStorage.setItem(LAST_QUERY_STORAGE_KEY, '{not json');
+        globalThis.localStorage.setItem(LAST_QUERY_STORAGE_KEY, '{not json');
         strictEqual(readLastQuery(), null);
 
-        window.localStorage.setItem(LAST_QUERY_STORAGE_KEY, JSON.stringify({ username: '', from: '' }));
+        globalThis.localStorage.setItem(LAST_QUERY_STORAGE_KEY, JSON.stringify({ username: '', from: '' }));
         strictEqual(readLastQuery(), null);
 
-        window.localStorage.setItem(LAST_QUERY_STORAGE_KEY, JSON.stringify(['mgifford']));
+        globalThis.localStorage.setItem(LAST_QUERY_STORAGE_KEY, JSON.stringify(['mgifford']));
         strictEqual(readLastQuery(), null);
     });
 
@@ -237,7 +177,7 @@ describe('readLastQuery / saveLastQuery / clearLastQuery', () => {
     });
 
     it('does not throw when storage is blocked', () => {
-        window.localStorage = {
+        globalThis.localStorage = {
             getItem() {
                 throw new Error('blocked');
             },
