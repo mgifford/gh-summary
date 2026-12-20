@@ -1,9 +1,30 @@
 // GitHub Activity Summary - Client-side Application
 
+import {
+    buildAsOfResultHtml,
+    buildAsOfViews,
+    clearLastQuery,
+    escapeHtml,
+    formatDateInTimeZone,
+    formatDateWithDayOfWeek,
+    formatDateTime,
+    formatLocalDate,
+    formatZonedDateTime,
+    getAsOfPeriod,
+    getEffectiveTimeZone,
+    getHalfMonthPeriod,
+    getHalfMonthRange,
+    getViewAvailability,
+    isValidDateString,
+    parseDateLocal,
+    processEventsForDisplay,
+    readLastQuery,
+    saveLastQuery
+} from './lib/activity-views.js';
+
 // Configuration
 const API_BASE = 'https://api.github.com';
 const DATA_DIR = '_data';
-const LAST_QUERY_STORAGE_KEY = 'gh-summary:last-query:v1';
 
 // State
 let cachedActivity = null;
@@ -203,22 +224,55 @@ function setupQueryForm() {
     const toDateInput = document.getElementById('query-date-to');
     const fromDateInput = document.getElementById('query-date-from');
     const monthInput = document.getElementById('period-month');
+    const asOfInput = document.getElementById('query-as-of');
     const clearButton = document.getElementById('clear-saved-query');
     const status = document.getElementById('saved-query-status');
+
+    const todayStr = formatLocalDate(new Date());
+
+    function setMonthField(period) {
+        if (monthInput) monthInput.value = `${period.year}-${String(period.month).padStart(2, '0')}`;
+    }
+
+    // Selecting a "View as of" date derives the query window: the start of
+    // that date's half-month through the date itself. From/To stay in step so
+    // the range being queried is always visible.
+    function applyAsOf(value) {
+        const period = getAsOfPeriod(value);
+        if (!period) return false;
+        fromDateInput.value = period.periodFrom;
+        toDateInput.value = period.asOf;
+        setMonthField(period);
+        return true;
+    }
+
+    function setDefaultDates() {
+        if (asOfInput) {
+            asOfInput.value = todayStr;
+            applyAsOf(todayStr);
+        } else {
+            const period = getHalfMonthPeriod(new Date());
+            fromDateInput.value = period.from;
+            toDateInput.value = period.to;
+            setMonthField(period);
+        }
+    }
 
     function setCurrentPeriod() {
         const period = getHalfMonthPeriod(new Date());
         fromDateInput.value = period.from;
         toDateInput.value = period.to;
-        if (monthInput) monthInput.value = `${period.year}-${String(period.month).padStart(2, '0')}`;
+        setMonthField(period);
+        if (asOfInput) asOfInput.value = '';
     }
 
     function showClearButton(visible) {
         if (clearButton) clearButton.hidden = !visible;
     }
 
-    // Default to the half-month period containing today: 1–15 or 16–end.
-    setCurrentPeriod();
+    // Default to the half-month containing today, through today: today is a
+    // partial day and later days are not part of a "through today" view.
+    setDefaultDates();
 
     // Restore the last query saved in this browser, unless the URL names a
     // user (a shared link is more specific than the saved query).
@@ -227,11 +281,21 @@ function setupQueryForm() {
         usernameInput.value = saved.username;
         if (saved.from) fromDateInput.value = saved.from;
         if (saved.to) toDateInput.value = saved.to;
+        if (asOfInput) {
+            if (saved.asOf) {
+                asOfInput.value = saved.asOf;
+                applyAsOf(saved.asOf);
+            } else {
+                // A query saved before "View as of" existed is a plain range.
+                asOfInput.value = '';
+            }
+        }
         syncPeriodMonth();
         showClearButton(true);
     }
 
-    // Fill the From and To dates from the chosen month and half.
+    // Fill the From and To dates from the chosen month and half. A preset is a
+    // full calendar period, so it leaves the as-of view.
     document.querySelectorAll('[data-period-half]').forEach((button) => {
         button.addEventListener('click', () => {
             const match = /^(\d{4})-(\d{2})$/.exec(monthInput ? monthInput.value : '');
@@ -245,32 +309,61 @@ function setupQueryForm() {
             const range = getHalfMonthRange(year, month, button.dataset.periodHalf === '2' ? 2 : 1);
             fromDateInput.value = range.from;
             toDateInput.value = range.to;
+            if (asOfInput) asOfInput.value = '';
         });
     });
 
-    // Keep the month field in step when a date is edited by hand.
-    fromDateInput.addEventListener('change', syncPeriodMonth);
+    // Editing From/To by hand is a plain range query, so clear the as-of
+    // date. Picking a new as-of date fills From/To again.
+    fromDateInput.addEventListener('change', () => {
+        if (asOfInput) asOfInput.value = '';
+        syncPeriodMonth();
+    });
+    toDateInput.addEventListener('change', () => {
+        if (asOfInput) asOfInput.value = '';
+    });
+    if (asOfInput) {
+        asOfInput.addEventListener('change', () => {
+            if (asOfInput.value) applyAsOf(asOfInput.value);
+        });
+    }
 
     form.addEventListener('submit', async (e) => {
         e.preventDefault();
         const username = usernameInput.value.trim();
-        const fromDate = fromDateInput.value;
-        const toDate = toDateInput.value;
-        
+        let fromDate = fromDateInput.value;
+        let toDate = toDateInput.value;
+        let asOf = asOfInput ? asOfInput.value : '';
+
+        if (asOf && isValidDateString(asOf)) {
+            // Always derive the window from the as-of date, so a stale or
+            // hand-edited range cannot reach past the selected day.
+            const period = getAsOfPeriod(asOf);
+            fromDate = period.periodFrom;
+            toDate = asOf;
+            fromDateInput.value = fromDate;
+            toDateInput.value = toDate;
+            syncPeriodMonth();
+        } else {
+            asOf = '';
+        }
+
         if (username) {
             // Update URL with username and date range parameters
             const url = new URL(window.location);
             url.searchParams.set('u', username);
             if (fromDate) url.searchParams.set('from', fromDate);
             if (toDate) url.searchParams.set('to', toDate);
+            if (asOf) url.searchParams.set('asof', asOf);
+            else url.searchParams.delete('asof');
             window.history.pushState({}, '', url);
 
-            if (saveLastQuery(username, fromDate, toDate)) {
+            if (saveLastQuery(username, fromDate, toDate, asOf)) {
                 showClearButton(true);
                 if (status) status.textContent = 'Query saved in this browser.';
             }
 
-            await queryUser(username, fromDate, toDate);
+            await queryUser(username, fromDate, toDate, asOf);
         }
     });
 
@@ -288,56 +381,85 @@ function setupQueryForm() {
 function checkUrlParameters() {
     const urlParams = new URLSearchParams(window.location.search);
     const username = urlParams.get('u');
-    
-    if (username && username.trim()) {
-        // Hide the default user section when viewing another user
-        document.getElementById('default-user-section').style.display = 'none';
-        
-        // Set the username in the input field
-        document.getElementById('query-username').value = username.trim();
-        
-        // Override date inputs if URL params are present
-        const fromParam = urlParams.get('from');
-        const toParam = urlParams.get('to');
-        if (fromParam) document.getElementById('query-date-from').value = fromParam;
-        if (toParam) document.getElementById('query-date-to').value = toParam;
+
+    if (!username || !username.trim()) return;
+
+    // Hide the default user section when viewing another user
+    document.getElementById('default-user-section').style.display = 'none';
+
+    // Set the username in the input field
+    document.getElementById('query-username').value = username.trim();
+
+    const fromInput = document.getElementById('query-date-from');
+    const toInput = document.getElementById('query-date-to');
+    const asOfInput = document.getElementById('query-as-of');
+    const fromParam = urlParams.get('from');
+    const toParam = urlParams.get('to');
+    const asOfParam = urlParams.get('asof');
+
+    let asOf = '';
+    if (asOfParam && isValidDateString(asOfParam)) {
+        // The as-of date always defines the period start and the selected day.
+        asOf = asOfParam;
+        if (asOfInput) asOfInput.value = asOf;
+        const period = getAsOfPeriod(asOf);
+        fromInput.value = period.periodFrom;
+        toInput.value = asOf;
         syncPeriodMonth();
-        
-        // Get date values (from URL params or form defaults)
-        const fromDate = document.getElementById('query-date-from').value;
-        const toDate = document.getElementById('query-date-to').value;
-        
-        // Query the user
-        queryUser(username.trim(), fromDate, toDate);
+    } else if (fromParam || toParam) {
+        // Existing shared From/To links keep their plain-range behaviour.
+        if (asOfInput) asOfInput.value = '';
+        if (fromParam) fromInput.value = fromParam;
+        if (toParam) toInput.value = toParam;
+        syncPeriodMonth();
+    } else if (asOfInput && isValidDateString(asOfInput.value)) {
+        // No explicit range in the URL: use the page default (today's
+        // half-month through today, in the as-of view).
+        asOf = asOfInput.value;
     }
+
+    queryUser(username.trim(), fromInput.value, toInput.value, asOf);
 }
 
 // Query another user's public activity
-async function queryUser(username, fromDate, toDate) {
+async function queryUser(username, fromDate, toDate, asOfDate = '') {
     const resultsSection = document.getElementById('query-results');
     const loadingDiv = document.getElementById('query-loading');
     const errorDiv = document.getElementById('query-error');
     const summaryDiv = document.getElementById('query-summary');
     const detailsDiv = document.getElementById('query-details');
-    
+
     // Show results section and loading state
     resultsSection.classList.remove('hidden');
     loadingDiv.classList.remove('hidden');
     errorDiv.classList.add('hidden');
     summaryDiv.innerHTML = '';
+    summaryDiv.classList.remove('hidden');
     detailsDiv.innerHTML = '';
     document.getElementById('queried-username').textContent = username;
-    
+
+    const timeZone = getEffectiveTimeZone();
+    const asOf = isValidDateString(asOfDate) ? asOfDate : '';
+    const isAsOfView = Boolean(asOf);
+
     try {
         // Parse dates and calculate days
         // Use parseDateLocal to treat YYYY-MM-DD strings as local midnight, avoiding
         // the off-by-one display issue caused by new Date('YYYY-MM-DD') parsing as UTC.
-        const startDate = (fromDate && parseDateLocal(fromDate)) || new Date(Date.now() - 14 * 24 * 60 * 60 * 1000);
-        const endDate = (toDate && parseDateLocal(toDate)) || new Date();
-        
+        let startDate;
+        let endDate;
+        if (isAsOfView) {
+            const period = getAsOfPeriod(asOf);
+            startDate = parseDateLocal(period.periodFrom);
+            endDate = parseDateLocal(asOf);
+        } else {
+            startDate = (fromDate && parseDateLocal(fromDate)) || new Date(Date.now() - 14 * 24 * 60 * 60 * 1000);
+            endDate = (toDate && parseDateLocal(toDate)) || new Date();
+        }
+
         // Set end date to end of day
         endDate.setHours(23, 59, 59, 999);
-        
+
         // Calculate number of days
         const daysDiff = Math.ceil((endDate - startDate) / (24 * 60 * 60 * 1000));
 
@@ -345,11 +467,21 @@ async function queryUser(username, fromDate, toDate) {
         let partialShown = false;
         function onPageFetched(partialEvents, pageNum, totalEventsFetched) {
             const loadingMsg = loadingDiv.querySelector('p');
+            if (isAsOfView) {
+                // The two as-of views are rendered together from the complete
+                // event list; while loading, only report progress.
+                if (loadingMsg) {
+                    loadingMsg.textContent = partialEvents.length > 0
+                        ? `Fetching activity data… (page ${pageNum} done, ${partialEvents.length} events so far)`
+                        : `Fetching activity data… (page ${pageNum} done)`;
+                }
+                return;
+            }
             if (partialEvents.length > 0) {
                 if (!partialShown) {
                     partialShown = true;
                     // Render partial results immediately while more pages load
-                    const partial = processEventsForDisplay(partialEvents, username, daysDiff);
+                    const partial = processEventsForDisplay(partialEvents, username, daysDiff, timeZone);
                     displaySummaryStats(partial.summary, 'query-summary');
                     detailsDiv.innerHTML = buildDetailsHtml(startDate, endDate, daysDiff, totalEventsFetched, pageNum, partialEvents.length, true);
                     displayActivityByType(partial.summary.activityByType, 'query-type-chart');
@@ -361,13 +493,30 @@ async function queryUser(username, fromDate, toDate) {
                 if (loadingMsg) loadingMsg.textContent = `Fetching activity data… (page ${pageNum} done)`;
             }
         }
-        
-        // Fetch public events for the user
-        const { events, totalFetched, pagesUsed, atLimit } = await fetchPublicEvents(username, startDate, endDate, onPageFetched);
-        
+
+        // Fetch public events for the user. This is ONE paginated public
+        // events query; both as-of views are built from this one event list.
+        const { events, totalFetched, pagesUsed, atLimit, oldestEventDate } =
+            await fetchPublicEvents(username, startDate, endDate, onPageFetched);
+        const fetchedAt = new Date();
+
         // Hide loading
         loadingDiv.classList.add('hidden');
-        
+
+        if (isAsOfView) {
+            const view = buildAsOfViews(events, {
+                asOf,
+                username,
+                timeZone,
+                fetchedAt,
+                truncated: atLimit,
+                today: formatDateInTimeZone(fetchedAt, timeZone),
+                oldestEventDate
+            });
+            renderAsOfResults(view);
+            return;
+        }
+
         if (events.length === 0) {
             if (atLimit) {
                 summaryDiv.innerHTML = `
@@ -383,23 +532,23 @@ async function queryUser(username, fromDate, toDate) {
             detailsDiv.innerHTML = '';
             return;
         }
-        
+
         // Process events and render final (complete) results
-        const processedData = processEventsForDisplay(events, username, daysDiff);
-        
+        const processedData = processEventsForDisplay(events, username, daysDiff, timeZone);
+
         // Display summary
         displaySummaryStats(processedData.summary, 'query-summary');
-        
+
         // Display details
-        detailsDiv.innerHTML = buildDetailsHtml(startDate, endDate, daysDiff, totalFetched, pagesUsed, events.length, false, atLimit);
-        
+        detailsDiv.innerHTML = buildDetailsHtml(startDate, endDate, daysDiff, totalFetched, pagesUsed, events.length, false, atLimit, { timeZone, fetchedAt });
+
         displayActivityByType(processedData.summary.activityByType, 'query-type-chart');
         displayTopRepositories(processedData.summary.topRepositories, 'query-repo-chart');
         displayDailyTimeline(processedData.dailyActivity, 'query-daily-timeline');
 
         // Display open contributions info for top repos (async, non-blocking)
         displayOpenContributions(processedData.summary.topRepositories, 'query-open-contributions');
-        
+
     } catch (error) {
         loadingDiv.classList.add('hidden');
         errorDiv.classList.remove('hidden');
@@ -408,9 +557,39 @@ async function queryUser(username, fromDate, toDate) {
     }
 }
 
+// Render the two labelled "View as of" sections and fill their charts.
+function renderAsOfResults(view) {
+    const summaryDiv = document.getElementById('query-summary');
+    const detailsDiv = document.getElementById('query-details');
+    summaryDiv.classList.add('hidden');
+    summaryDiv.innerHTML = '';
+    detailsDiv.innerHTML = buildAsOfResultHtml(view);
+
+    if (getViewAvailability(view, 'day') === 'active') {
+        displaySummaryStats(view.day.summary, 'selected-day-summary');
+        displayActivityByType(view.day.summary.activityByType, 'selected-day-type-chart');
+        displayTopRepositories(view.day.summary.topRepositories, 'selected-day-repo-chart');
+    }
+    if (getViewAvailability(view, 'period') === 'active') {
+        displaySummaryStats(view.period.summary, 'pay-period-summary');
+        displayActivityByType(view.period.summary.activityByType, 'pay-period-type-chart');
+        displayTopRepositories(view.period.summary.topRepositories, 'pay-period-repo-chart');
+        displayDailyTimeline(view.period.dailyActivity, 'pay-period-daily-timeline');
+        displayOpenContributions(view.period.summary.topRepositories, 'pay-period-open-contributions');
+    }
+}
+
 // Build the details section HTML
-function buildDetailsHtml(startDate, endDate, daysDiff, totalFetched, pagesUsed, matchedCount, isPartial, atLimit = false) {
+function buildDetailsHtml(startDate, endDate, daysDiff, totalFetched, pagesUsed, matchedCount, isPartial, atLimit = false, context = {}) {
     const partialNote = isPartial ? ' <em>(loading more…)</em>' : '';
+    const contextLines = [
+        context.timeZone
+            ? `<p><strong>Time zone:</strong> ${escapeHtml(context.timeZone)}</p>`
+            : '',
+        context.fetchedAt
+            ? `<p><strong>Data fetched:</strong> ${escapeHtml(formatZonedDateTime(context.fetchedAt, context.timeZone))}</p>`
+            : ''
+    ].join('\n            ');
     const limitBanner = atLimit ? `
         <div class="limit-warning">
             <strong>⚠️ GitHub API limit reached:</strong> The GitHub public events API only returns your ~300 most recent public events.
@@ -421,6 +600,7 @@ function buildDetailsHtml(startDate, endDate, daysDiff, totalFetched, pagesUsed,
         <div class="date-range-info">
             <p><strong>Date Range:</strong> ${startDate.toLocaleDateString()} to ${endDate.toLocaleDateString()} (${daysDiff} days)</p>
             <p class="debug-info">Fetched ${totalFetched} event(s) across ${pagesUsed} page(s); ${matchedCount} matched the date range.${partialNote}</p>
+            ${contextLines}
             ${limitBanner}
         </div>
         <div class="chart-section">
@@ -446,6 +626,7 @@ async function fetchPublicEvents(username, startDate, endDate, onPageFetched = n
     let page = 1;
     const maxPages = 10; // GitHub public events API supports at most 300 events (3 pages of 100); extra pages return 422
     let hitApiLimit = false; // true when GitHub returns 422, meaning we've exhausted available history
+    let pagesFetched = 0;
     
     console.debug(`[gh-summary] Fetching events for ${username}, range: ${startDate.toISOString()} → ${endDate.toISOString()}`);
     
@@ -482,6 +663,7 @@ async function fetchPublicEvents(username, startDate, endDate, onPageFetched = n
         const oldest = events[events.length - 1];
         console.debug(`[gh-summary] Page ${page}: ${events.length} events, newest: ${events[0].created_at}, oldest: ${oldest.created_at}`);
         allEvents.push(...events);
+        pagesFetched++;
 
         // Notify caller with partial results after each page
         if (onPageFetched) {
@@ -507,7 +689,7 @@ async function fetchPublicEvents(username, startDate, endDate, onPageFetched = n
         return eventDate >= startDate && eventDate <= endDate;
     });
     
-    console.debug(`[gh-summary] Total fetched: ${allEvents.length} (${page - 1} page(s)), matched date range: ${filtered.length}`);
+    console.debug(`[gh-summary] Total fetched: ${allEvents.length} (${pagesFetched} page(s)), matched date range: ${filtered.length}`);
     
     // atLimit is true when we hit the API hard limit (422) before finding events old enough
     // to cover the start of the requested date range. This means activity may exist in that
@@ -516,81 +698,9 @@ async function fetchPublicEvents(username, startDate, endDate, onPageFetched = n
     const oldestFetched = allEvents.length > 0 ? new Date(allEvents[allEvents.length - 1].created_at) : null;
     const reachedPaginationEnd = hitApiLimit || page > maxPages;
     const atLimit = reachedPaginationEnd && (oldestFetched === null || oldestFetched > startDate);
-    
-    return { events: filtered, totalFetched: allEvents.length, pagesUsed: page - 1, atLimit };
-}
+    const oldestEventDate = oldestFetched ? formatLocalDate(oldestFetched) : null;
 
-// Process events for display
-function processEventsForDisplay(events, username, days) {
-    const repoStats = new Map();
-    const typeStats = new Map();
-    const dailyMap = new Map();
-    
-    for (const e of events) {
-        const type = classifyEvent(e);
-        const repo = e.repo?.name || 'unknown';
-        // Use local-timezone date components so events are grouped by the user's
-        // local date rather than UTC (avoids showing future-dated activity for
-        // users in negative UTC offsets like ET).
-        const eventDate = new Date(e.created_at);
-        const date = formatLocalDate(eventDate);
-        
-        repoStats.set(repo, (repoStats.get(repo) || 0) + 1);
-        typeStats.set(type, (typeStats.get(type) || 0) + 1);
-        
-        if (!dailyMap.has(date)) {
-            dailyMap.set(date, { date, total: 0, byType: {}, byRepo: {} });
-        }
-        const dayEntry = dailyMap.get(date);
-        dayEntry.total++;
-        dayEntry.byType[type] = (dayEntry.byType[type] || 0) + 1;
-        dayEntry.byRepo[repo] = (dayEntry.byRepo[repo] || 0) + 1;
-    }
-    
-    const topRepos = Array.from(repoStats.entries())
-        .sort((a, b) => b[1] - a[1])
-        .slice(0, 10)
-        .map(([repo, count]) => ({ repo, count }));
-    
-    const topTypes = Array.from(typeStats.entries())
-        .sort((a, b) => b[1] - a[1])
-        .map(([type, count]) => ({ type, count }));
-    
-    // Sort daily activity newest-first
-    const dailyActivity = Array.from(dailyMap.values())
-        .sort((a, b) => b.date.localeCompare(a.date));
-    
-    return {
-        user: username,
-        dailyActivity,
-        summary: {
-            totalEvents: events.length,
-            totalDaysWithActivity: dailyMap.size,
-            averagePerDay: (events.length / days).toFixed(1),
-            topRepositories: topRepos,
-            activityByType: topTypes
-        }
-    };
-}
-
-// Classify event types
-function classifyEvent(e) {
-    switch (e.type) {
-        case 'PushEvent': return 'commit';
-        case 'IssuesEvent': return 'issue';
-        case 'IssueCommentEvent': return 'issue comment';
-        case 'PullRequestEvent': return 'pull request';
-        case 'PullRequestReviewEvent': return 'pr review';
-        case 'PullRequestReviewCommentEvent': return 'pr review comment';
-        case 'CommitCommentEvent': return 'commit comment';
-        case 'DiscussionEvent': return 'discussion';
-        case 'DiscussionCommentEvent': return 'discussion comment';
-        case 'GollumEvent': return 'wiki';
-        case 'CreateEvent': return 'create';
-        case 'DeleteEvent': return 'delete';
-        case 'ReleaseEvent': return 'release';
-        default: return e.type.replace(/Event$/, '').toLowerCase();
-    }
+    return { events: filtered, totalFetched: allEvents.length, pagesUsed: pagesFetched, atLimit, oldestEventDate };
 }
 
 // ── Open Contributions Descriptor support ─────────────────────────────────────
@@ -698,26 +808,6 @@ async function displayOpenContributions(topRepos, containerId) {
     `;
 }
 
-// ── Half-month periods and saved query ──────────────────────────────────────
-
-// Inclusive dates for one half of a month: 1st–15th or 16th–last day.
-function getHalfMonthRange(year, month, half) {
-    const mm = String(month).padStart(2, '0');
-    if (half === 1) {
-        return { from: `${year}-${mm}-01`, to: `${year}-${mm}-15` };
-    }
-    const lastDay = new Date(year, month, 0).getDate();
-    return { from: `${year}-${mm}-16`, to: `${year}-${mm}-${String(lastDay).padStart(2, '0')}` };
-}
-
-// The half-month period containing `date`, in the visitor's local time.
-function getHalfMonthPeriod(date) {
-    const year = date.getFullYear();
-    const month = date.getMonth() + 1;
-    const half = date.getDate() <= 15 ? 1 : 2;
-    return { year, month, half, ...getHalfMonthRange(year, month, half) };
-}
-
 // Keep the month field in step with the From date.
 function syncPeriodMonth() {
     const monthInput = document.getElementById('period-month');
@@ -725,101 +815,4 @@ function syncPeriodMonth() {
     if (!monthInput || !fromDateInput) return;
     const match = /^(\d{4})-(\d{2})/.exec(fromDateInput.value);
     if (match) monthInput.value = `${match[1]}-${match[2]}`;
-}
-
-function isValidStoredDate(value) {
-    return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value) && parseDateLocal(value) !== null;
-}
-
-// Only use the small, known shape we write ourselves.
-function isValidLastQuery(value) {
-    if (!value || typeof value !== 'object' || Array.isArray(value)) return false;
-    if (typeof value.username !== 'string' || !value.username.trim()) return false;
-    if (value.from !== '' && !isValidStoredDate(value.from)) return false;
-    if (value.to !== '' && !isValidStoredDate(value.to)) return false;
-    if (value.from && value.to && value.from > value.to) return false;
-    return true;
-}
-
-function readLastQuery() {
-    try {
-        const raw = window.localStorage.getItem(LAST_QUERY_STORAGE_KEY);
-        if (!raw) return null;
-        const saved = JSON.parse(raw);
-        return isValidLastQuery(saved) ? { ...saved, username: saved.username.trim() } : null;
-    } catch {
-        return null;
-    }
-}
-
-function saveLastQuery(username, fromDate, toDate) {
-    try {
-        window.localStorage.setItem(
-            LAST_QUERY_STORAGE_KEY,
-            JSON.stringify({ username: username.trim(), from: fromDate || '', to: toDate || '' })
-        );
-        return true;
-    } catch {
-        return false;
-    }
-}
-
-function clearLastQuery() {
-    try {
-        window.localStorage.removeItem(LAST_QUERY_STORAGE_KEY);
-        return true;
-    } catch {
-        return false;
-    }
-}
-
-// ── Utility functions ──────────────────────────────────────────────────────────
-
-// Format a Date object as a YYYY-MM-DD string using the local timezone.
-// Used to group events by the user's local date rather than UTC.
-function formatLocalDate(date) {
-    const y = date.getFullYear();
-    const m = String(date.getMonth() + 1).padStart(2, '0');
-    const d = String(date.getDate()).padStart(2, '0');
-    return `${y}-${m}-${d}`;
-}
-
-// Parse a YYYY-MM-DD string as local midnight to avoid the off-by-one timezone
-// issue that occurs when new Date('YYYY-MM-DD') is treated as UTC midnight and
-// then displayed with toLocaleDateString() in a negative-offset timezone.
-function parseDateLocal(dateStr) {
-    if (!dateStr || typeof dateStr !== 'string') return null;
-    const parts = dateStr.split('-').map(Number);
-    if (parts.length !== 3 || parts.some(isNaN)) return null;
-    const [year, month, day] = parts;
-    return new Date(year, month - 1, day);
-}
-
-function formatDateWithDayOfWeek(dateStr) {
-    // Parse YYYY-MM-DD in local time to avoid timezone-shift issues
-    const [year, month, day] = dateStr.split('-').map(Number);
-    const date = new Date(year, month - 1, day);
-    return new Intl.DateTimeFormat('en-GB', {
-        weekday: 'long',
-        day: '2-digit',
-        month: 'long',
-        year: 'numeric'
-    }).format(date);
-}
-
-function formatDateTime(date) {
-    return new Intl.DateTimeFormat('en-US', {
-        year: 'numeric',
-        month: 'long',
-        day: 'numeric',
-        hour: '2-digit',
-        minute: '2-digit',
-        timeZoneName: 'short'
-    }).format(date);
-}
-
-function escapeHtml(text) {
-    const div = document.createElement('div');
-    div.textContent = text;
-    return div.innerHTML;
 }

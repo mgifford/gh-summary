@@ -11,7 +11,8 @@ A Node.js tool to fetch and summarize your (or any user's) GitHub activity. Avai
 - **Query any user**: Enter any GitHub username to view their public activity in real-time
 - **Visual dashboards**: Charts and statistics for activity types, repositories, and daily timelines
 - **Half-month date presets**: Pick a month and fill a time-tracking period: 1–15 or 16 to the end of the month
-- **Remembers your last query**: The username and date range are saved in this browser (with a Clear saved query button)
+- **View as of**: Pick a day to see **Activity on selected day** and **Pay-period activity through selected day**, using the effective time zone and without including later activity
+- **Remembers your last query**: The username, date range and as-of date are saved in this browser (with a Clear saved query button)
 
 ### CLI Tools
 - Summarize GitHub activity by day
@@ -106,6 +107,29 @@ lowest rate limit it saw, for example:
 ```
 
 This is also printed by the CLI tools. It contains no tokens or private repository names.
+
+### View as of
+
+The query form's **View as of** date shows two views from one public events query:
+
+- **Activity on selected day** — events whose date, in the browser's time zone, is the
+  selected date.
+- **Pay-period activity through selected day** — events from the start of that date's
+  half-month (the 1st or the 16th) through the selected date.
+
+The result header shows the effective time zone, the day cutoff, and when the data was
+actually fetched. Selecting today marks the day as partial and only includes events up
+to the fetch time. Selecting an earlier date keeps that day's cutoff, so later activity
+is excluded even though it existed when the data was fetched.
+
+The view is shareable as `?u=<username>&asof=YYYY-MM-DD` (with matching `from` and `to`
+values). Existing `?u=<username>&from=...&to=...` links still open a plain date-range
+view, and the half-month preset buttons still fill From and To. Saved queries remember
+the as-of date too.
+
+GitHub's public events API returns only its most recent ~300 events. When that limit
+makes history incomplete, the views say so — a day with no matches is shown as
+unavailable rather than as zero activity.
 
 ### Contributions summary via GraphQL (opt-in prototype)
 
@@ -225,7 +249,7 @@ Wednesday 2025-08-13
 
 - **Public data only**: When querying other users via the web interface, only public activity is displayed
 - **Aggregated private stats**: For the default user, statistics about private repository contributions are included but no specific repository names or details are exposed
-- **No server-side storage**: User queries via the web interface are not sent to or stored by this site; data is fetched in real-time from GitHub. The last query (username and dates) is saved in this browser's local storage and can be cleared with **Clear saved query**
+- **No server-side storage**: User queries via the web interface are not sent to or stored by this site; data is fetched in real-time from GitHub. The last query (username, dates and as-of date) is saved in this browser's local storage and can be cleared with **Clear saved query**
 - **Token security**: GitHub tokens are never exposed in the web interface and are only used server-side during data generation
 
 ## Requirements

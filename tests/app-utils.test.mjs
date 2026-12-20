@@ -1,7 +1,11 @@
 /**
- * Tests for pure utility functions in app.js:
+ * Tests for pure utility functions used by app.js:
  *   parseDateLocal, safeUrl, classifyEvent, processEventsForDisplay,
  *   formatDateWithDayOfWeek, formatDateTime, buildDetailsHtml
+ *
+ * The date/event helpers are imported from lib/activity-views.js (the module
+ * app.js imports). safeUrl and buildDetailsHtml still live in app.js and are
+ * copied here for the isolated DOM-free tests.
  *
  * escapeHtml and DOM-dependent rendering functions (displaySummaryStats,
  * displayDailyTimeline, renderOpenContributionCard, etc.) are not tested
@@ -11,16 +15,13 @@
 import { describe, it } from 'node:test';
 import { strictEqual, deepStrictEqual, ok } from 'node:assert';
 
-// ── Inline definitions ───────────────────────────────────────────────────────
-// Copied verbatim from app.js to allow isolated unit testing without a DOM.
-
-function parseDateLocal(dateStr) {
-  if (!dateStr || typeof dateStr !== 'string') return null;
-  const parts = dateStr.split('-').map(Number);
-  if (parts.length !== 3 || parts.some(isNaN)) return null;
-  const [year, month, day] = parts;
-  return new Date(year, month - 1, day);
-}
+import {
+  classifyEvent,
+  formatDateWithDayOfWeek,
+  formatDateTime,
+  parseDateLocal,
+  processEventsForDisplay
+} from '../lib/activity-views.js';
 
 function safeUrl(url) {
   try {
@@ -31,92 +32,10 @@ function safeUrl(url) {
   }
 }
 
-function classifyEvent(e) {
-  switch (e.type) {
-    case 'PushEvent': return 'commit';
-    case 'IssuesEvent': return 'issue';
-    case 'IssueCommentEvent': return 'issue comment';
-    case 'PullRequestEvent': return 'pull request';
-    case 'PullRequestReviewEvent': return 'pr review';
-    case 'PullRequestReviewCommentEvent': return 'pr review comment';
-    case 'CommitCommentEvent': return 'commit comment';
-    case 'DiscussionEvent': return 'discussion';
-    case 'DiscussionCommentEvent': return 'discussion comment';
-    case 'GollumEvent': return 'wiki';
-    case 'CreateEvent': return 'create';
-    case 'DeleteEvent': return 'delete';
-    case 'ReleaseEvent': return 'release';
-    default: return e.type.replace(/Event$/, '').toLowerCase();
-  }
-}
-
-function processEventsForDisplay(events, username, days) {
-  const repoStats = new Map();
-  const typeStats = new Map();
-  const dailyMap = new Map();
-
-  for (const e of events) {
-    const type = classifyEvent(e);
-    const repo = e.repo?.name || 'unknown';
-    const date = new Date(e.created_at).toISOString().split('T')[0];
-
-    repoStats.set(repo, (repoStats.get(repo) || 0) + 1);
-    typeStats.set(type, (typeStats.get(type) || 0) + 1);
-
-    if (!dailyMap.has(date)) {
-      dailyMap.set(date, { date, total: 0, byType: {}, byRepo: {} });
-    }
-    const dayEntry = dailyMap.get(date);
-    dayEntry.total++;
-    dayEntry.byType[type] = (dayEntry.byType[type] || 0) + 1;
-    dayEntry.byRepo[repo] = (dayEntry.byRepo[repo] || 0) + 1;
-  }
-
-  const topRepos = Array.from(repoStats.entries())
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 10)
-    .map(([repo, count]) => ({ repo, count }));
-
-  const topTypes = Array.from(typeStats.entries())
-    .sort((a, b) => b[1] - a[1])
-    .map(([type, count]) => ({ type, count }));
-
-  const dailyActivity = Array.from(dailyMap.values())
-    .sort((a, b) => b.date.localeCompare(a.date));
-
-  return {
-    user: username,
-    dailyActivity,
-    summary: {
-      totalEvents: events.length,
-      totalDaysWithActivity: dailyMap.size,
-      averagePerDay: (events.length / days).toFixed(1),
-      topRepositories: topRepos,
-      activityByType: topTypes,
-    },
-  };
-}
-
-function formatDateWithDayOfWeek(dateStr) {
-  const [year, month, day] = dateStr.split('-').map(Number);
-  const date = new Date(year, month - 1, day);
-  return new Intl.DateTimeFormat('en-GB', {
-    weekday: 'long',
-    day: '2-digit',
-    month: 'long',
-    year: 'numeric',
-  }).format(date);
-}
-
-function formatDateTime(date) {
-  return new Intl.DateTimeFormat('en-US', {
-    year: 'numeric',
-    month: 'long',
-    day: 'numeric',
-    hour: '2-digit',
-    minute: '2-digit',
-    timeZoneName: 'short',
-  }).format(date);
+// Use UTC explicitly so the date-bucket tests do not depend on the machine's
+// time zone (the page passes its displayed zone instead).
+function processEventsForDisplayUtc(events, username, days) {
+  return processEventsForDisplay(events, username, days, 'UTC');
 }
 
 function buildDetailsHtml(startDate, endDate, daysDiff, totalFetched, pagesUsed, matchedCount, isPartial) {
@@ -234,7 +153,7 @@ describe('safeUrl', () => {
 
 describe('processEventsForDisplay', () => {
   it('returns empty result for no events', () => {
-    const result = processEventsForDisplay([], 'alice', 14);
+    const result = processEventsForDisplayUtc([], 'alice', 14);
     strictEqual(result.user, 'alice');
     strictEqual(result.summary.totalEvents, 0);
     strictEqual(result.summary.totalDaysWithActivity, 0);
@@ -245,7 +164,7 @@ describe('processEventsForDisplay', () => {
   });
 
   it('sets the correct user field', () => {
-    const result = processEventsForDisplay([], 'bobsmith', 7);
+    const result = processEventsForDisplayUtc([], 'bobsmith', 7);
     strictEqual(result.user, 'bobsmith');
   });
 
@@ -254,7 +173,7 @@ describe('processEventsForDisplay', () => {
       { type: 'PushEvent', created_at: '2024-03-15T10:00:00Z', repo: { name: 'a/b' } },
       { type: 'IssuesEvent', created_at: '2024-03-15T11:00:00Z', repo: { name: 'a/b' } },
     ];
-    const result = processEventsForDisplay(events, 'alice', 7);
+    const result = processEventsForDisplayUtc(events, 'alice', 7);
     strictEqual(result.summary.totalEvents, 2);
   });
 
@@ -264,7 +183,7 @@ describe('processEventsForDisplay', () => {
       { type: 'PushEvent', created_at: '2024-03-15T11:00:00Z', repo: { name: 'a/b' } },
       { type: 'PushEvent', created_at: '2024-03-16T10:00:00Z', repo: { name: 'a/b' } },
     ];
-    const result = processEventsForDisplay(events, 'alice', 7);
+    const result = processEventsForDisplayUtc(events, 'alice', 7);
     strictEqual(result.summary.totalDaysWithActivity, 2);
   });
 
@@ -273,7 +192,7 @@ describe('processEventsForDisplay', () => {
       { type: 'PushEvent', created_at: '2024-03-15T10:00:00Z', repo: { name: 'a/b' } },
       { type: 'PushEvent', created_at: '2024-03-16T10:00:00Z', repo: { name: 'a/b' } },
     ];
-    const result = processEventsForDisplay(events, 'alice', 14);
+    const result = processEventsForDisplayUtc(events, 'alice', 14);
     strictEqual(result.summary.averagePerDay, (2 / 14).toFixed(1));
   });
 
@@ -283,7 +202,7 @@ describe('processEventsForDisplay', () => {
       { type: 'PushEvent', created_at: '2024-03-15T11:00:00Z', repo: { name: 'a/popular' } },
       { type: 'PushEvent', created_at: '2024-03-15T12:00:00Z', repo: { name: 'a/quiet' } },
     ];
-    const result = processEventsForDisplay(events, 'alice', 7);
+    const result = processEventsForDisplayUtc(events, 'alice', 7);
     strictEqual(result.summary.topRepositories[0].repo, 'a/popular');
     strictEqual(result.summary.topRepositories[0].count, 2);
     strictEqual(result.summary.topRepositories[1].repo, 'a/quiet');
@@ -295,7 +214,7 @@ describe('processEventsForDisplay', () => {
       created_at: '2024-03-15T10:00:00Z',
       repo: { name: `a/repo-${i}` },
     }));
-    const result = processEventsForDisplay(events, 'alice', 15);
+    const result = processEventsForDisplayUtc(events, 'alice', 15);
     ok(result.summary.topRepositories.length <= 10);
   });
 
@@ -305,7 +224,7 @@ describe('processEventsForDisplay', () => {
       { type: 'PushEvent', created_at: '2024-03-15T11:00:00Z', repo: { name: 'a/b' } },
       { type: 'IssuesEvent', created_at: '2024-03-15T12:00:00Z', repo: { name: 'a/b' } },
     ];
-    const result = processEventsForDisplay(events, 'alice', 7);
+    const result = processEventsForDisplayUtc(events, 'alice', 7);
     strictEqual(result.summary.activityByType[0].type, 'commit');
     strictEqual(result.summary.activityByType[0].count, 2);
     strictEqual(result.summary.activityByType[1].type, 'issue');
@@ -318,7 +237,7 @@ describe('processEventsForDisplay', () => {
       { type: 'PushEvent', created_at: '2024-03-16T10:00:00Z', repo: { name: 'a/b' } },
       { type: 'PushEvent', created_at: '2024-03-15T10:00:00Z', repo: { name: 'a/b' } },
     ];
-    const result = processEventsForDisplay(events, 'alice', 7);
+    const result = processEventsForDisplayUtc(events, 'alice', 7);
     const dates = result.dailyActivity.map(d => d.date);
     strictEqual(dates[0], '2024-03-16');
     strictEqual(dates[1], '2024-03-15');
@@ -331,7 +250,7 @@ describe('processEventsForDisplay', () => {
       { type: 'PushEvent', created_at: '2024-03-15T09:00:00Z', repo: { name: 'a/b' } },
       { type: 'IssuesEvent', created_at: '2024-03-15T10:00:00Z', repo: { name: 'a/c' } },
     ];
-    const result = processEventsForDisplay(events, 'alice', 7);
+    const result = processEventsForDisplayUtc(events, 'alice', 7);
     const day = result.dailyActivity[0];
     strictEqual(day.total, 3);
     strictEqual(day.byType['commit'], 2);
@@ -342,7 +261,7 @@ describe('processEventsForDisplay', () => {
 
   it('uses "unknown" when an event has no repo name', () => {
     const events = [{ type: 'PushEvent', created_at: '2024-03-15T10:00:00Z' }];
-    const result = processEventsForDisplay(events, 'alice', 7);
+    const result = processEventsForDisplayUtc(events, 'alice', 7);
     strictEqual(result.summary.topRepositories[0].repo, 'unknown');
   });
 });
