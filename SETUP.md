@@ -108,7 +108,7 @@ The tool is designed to be privacy-respecting:
 
 ### For Queried Users
 - **Only public data** is fetched and displayed
-- **No data is stored** - queries are real-time only
+- **No server-side storage** - queries are real-time only; the last username, dates and optional as-of date are saved in this browser only (and can be cleared)
 - **Rate limited** by GitHub API
 
 ## Troubleshooting
@@ -184,9 +184,11 @@ Leave empty `[]` to track all event types.
 
 ### Timezone Considerations
 
-The `schedule.timezone` in `config.yml` affects:
-- How dates are displayed in the activity timeline
-- When "today" starts and ends
+The interactive query view groups days in the browser's time zone. The results header
+shows the effective time zone, including its abbreviation and UTC offset.
+
+The `schedule.timezone` in `config.yml` affects how the generated default-user activity
+data is grouped by day and dated in its timeline.
 
 The GitHub Actions schedule runs in UTC regardless of this setting.
 

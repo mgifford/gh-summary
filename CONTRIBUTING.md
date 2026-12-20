@@ -52,10 +52,18 @@ gh-summary/
 ├── gh-summary.mjs           # CLI tool for user activity
 ├── gh-org-summary.mjs       # CLI tool for organization activity
 ├── generate-data.mjs        # Data generator for GitHub Pages
+├── generate-usage.mjs       # Usage and AI statistics generator
 ├── config.yml               # Configuration file
 ├── index.html               # Web interface HTML
-├── app.js                   # Web interface JavaScript
+├── app.js                   # Web interface JavaScript (ES module)
 ├── styles.css               # Web interface styles
+├── usage.html / usage.js    # Usage & AI page
+├── lib/
+│   ├── activity-views.js    # Shared pure date, time-zone and view helpers
+│   ├── github-contributions.mjs
+│   └── github-requests.mjs
+├── tests/                   # Node test files (`npm test`)
+├── docs/lessons/            # Durable project lessons
 ├── _data/                   # Cached activity data
 │   ├── activity.json
 │   └── metadata.json
@@ -67,18 +75,19 @@ gh-summary/
 
 ### Code Style
 
-- Use 2 spaces for indentation (JavaScript, HTML, CSS)
+- Follow the surrounding file's indentation (web files use 4 spaces, tests use 2)
 - Use meaningful variable names
 - Add comments for complex logic
 - Follow existing code patterns
 
 ### Testing Your Changes
 
-1. **CLI tools**: Run with various options to ensure they work
-2. **Data generator**: Verify JSON output is valid
-3. **Web interface**: Test in multiple browsers (Chrome, Firefox, Safari)
-4. **Mobile responsive**: Test on mobile viewport sizes
-5. **Accessibility**: Ensure keyboard navigation works
+1. **Unit tests**: Run `npm test` (Node's built-in test runner, no install needed)
+2. **CLI tools**: Run with various options to ensure they work
+3. **Data generator**: Verify JSON output is valid
+4. **Web interface**: Test in multiple browsers (Chrome, Firefox, Safari)
+5. **Mobile responsive**: Test on mobile viewport sizes
+6. **Accessibility**: Ensure keyboard navigation works
 
 ## Types of Contributions
 

@@ -50,7 +50,7 @@ The web interface features a clean, modern design with the following sections:
 │ Query Another User                                         │
 │                                                            │
 │ Enter any GitHub username to view their public activity.  │
-│ Data is fetched in real-time and not stored.             │
+│ Data is fetched from GitHub in real-time.                 │
 │                                                            │
 │ ┌──────────────────────────────────┬──────────────┐      │
 │ │ Enter GitHub username            │ View Activity│      │
@@ -58,11 +58,29 @@ The web interface features a clean, modern design with the following sections:
 └────────────────────────────────────────────────────────────┘
 ```
 
+The form also provides:
+
+- **From** and **To** date inputs for a plain range query.
+- A **Half-month period** month field with **1 to 15** and **16 to end** preset
+  buttons, which fill From and To.
+- A **View as of date** field. Choosing a date sets From to the start of that
+  date's half-month and To to the selected date. Submitting shows the two
+  labelled views **Activity on selected day** and **Pay-period activity through
+  selected day**. Editing From or To, or pressing a preset, returns to the plain
+  range view.
+- The username, dates and optional as-of date are saved in this browser only;
+  **Clear saved query** removes them. Shared URLs use `u`, `from`, `to` and the
+  optional `asof`.
+
 #### Query Results (shown after submitting)
-- Loading spinner while fetching
-- Same summary statistics and charts as default user
-- Data appears in real-time
-- No data stored
+- Loading spinner and page progress while fetching
+- As-of queries show the effective time zone, day cutoff and data-fetch time,
+  followed by the two labelled views. Today is marked as a partial day, and
+  truncated API history is shown as unavailable rather than as zero activity.
+- Plain From/To queries show a date-range summary, summary statistics, charts
+  and a daily timeline.
+- Only public activity is fetched for queried users. The last query stays in
+  this browser's local storage and is never sent to a server.
 
 ### Footer
 ```
