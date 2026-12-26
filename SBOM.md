@@ -22,6 +22,8 @@ Software Bill of Materials for `gh-summary`.
 |---|---|---|---|
 | `actions/checkout` | `v4` | `generate-data.yml`, `pages.yml` | MIT |
 | `actions/setup-node` | `v4` | `generate-data.yml` | MIT |
+| `actions/checkout` | `v7` | `tests.yml` | MIT |
+| `actions/setup-node` | `v7` | `tests.yml` | MIT |
 | `actions/configure-pages` | `v4` | `pages.yml` | MIT |
 | `actions/upload-pages-artifact` | `v3` | `pages.yml` | MIT |
 | `actions/deploy-pages` | `v4` | `pages.yml` | MIT |
