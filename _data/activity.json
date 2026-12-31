@@ -1,1813 +1,1978 @@
 {
   "user": "mgifford",
-  "generated": "2026-12-19T15:39:30.685Z",
+  "generated": "2026-12-31T05:45:29.257Z",
   "period": {
     "days": 14,
-    "start": "2026-12-05",
-    "end": "2026-12-19"
+    "start": "2026-12-17",
+    "end": "2026-12-31"
   },
   "summary": {
     "totalEvents": 300,
-    "totalDaysWithActivity": 7,
+    "totalDaysWithActivity": 2,
     "averagePerDay": "21.4",
     "topRepositories": [
       {
-        "repo": "mgifford/occ",
-        "count": 148
+        "repo": "mgifford/marp-live",
+        "count": 72
       },
       {
-        "repo": "localgovdrupal/vital-core-lgd-data",
-        "count": 55
+        "repo": "mgifford/pdf-crawler",
+        "count": 30
       },
       {
-        "repo": "mgifford/vital-core-nsf-data",
-        "count": 27
-      },
-      {
-        "repo": "mgifford/open-scans",
+        "repo": "mgifford/permutations",
         "count": 23
       },
       {
-        "repo": "mgifford/vital-core-data",
-        "count": 19
+        "repo": "mgifford/occ",
+        "count": 21
       },
       {
-        "repo": "mgifford/oln",
+        "repo": "mgifford/vital-core-nsf-data",
+        "count": 18
+      },
+      {
+        "repo": "mgifford/open-susty-scans",
+        "count": 14
+      },
+      {
+        "repo": "mgifford/ACCESSIBILITY.md",
+        "count": 14
+      },
+      {
+        "repo": "mgifford/drupal-core-lab",
+        "count": 13
+      },
+      {
+        "repo": "mgifford/tune-my-repos",
         "count": 12
       },
       {
-        "repo": "mgifford/record-a-goose-sighting",
-        "count": 6
-      },
-      {
-        "repo": "mgifford/Funding-FOSS",
-        "count": 4
-      },
-      {
-        "repo": "mgifford/dpg-dpi-govstack-map",
-        "count": 2
-      },
-      {
-        "repo": "kakoni/awesome-healthcare",
-        "count": 1
+        "repo": "localgovdrupal/vital-core-lgd-data",
+        "count": 12
       }
     ],
     "activityByType": [
       {
-        "type": "commit",
-        "count": 124
-      },
-      {
-        "type": "delete",
-        "count": 84
-      },
-      {
         "type": "pull request",
-        "count": 71
+        "count": 105
       },
       {
-        "type": "create",
-        "count": 10
-      },
-      {
-        "type": "issue comment",
-        "count": 6
+        "type": "commit",
+        "count": 79
       },
       {
         "type": "issue",
-        "count": 4
+        "count": 39
       },
       {
-        "type": "watch",
-        "count": 1
+        "type": "issue comment",
+        "count": 31
+      },
+      {
+        "type": "create",
+        "count": 25
+      },
+      {
+        "type": "delete",
+        "count": 17
+      },
+      {
+        "type": "pr review comment",
+        "count": 2
+      },
+      {
+        "type": "pr review",
+        "count": 2
       }
     ]
   },
   "dailyActivity": [
     {
-      "date": "2026-12-13",
-      "total": 5,
-      "byType": {
-        "commit": 5
-      },
-      "byRepo": {
-        "mgifford/vital-core-data": 1,
-        "localgovdrupal/vital-core-lgd-data": 2,
-        "mgifford/vital-core-nsf-data": 2
-      },
-      "events": [
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-14T03:23:08Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-14T02:45:52Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-14T02:42:40Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-14T02:43:49Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-14T02:11:56Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-14",
-      "total": 25,
-      "byType": {
-        "commit": 25
-      },
-      "byRepo": {
-        "mgifford/vital-core-nsf-data": 10,
-        "mgifford/vital-core-data": 6,
-        "localgovdrupal/vital-core-lgd-data": 9
-      },
-      "events": [
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-15T03:35:31Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-15T03:33:26Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-15T03:43:34Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-14T23:33:10Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-14T19:15:21Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-14T19:04:22Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-14T19:06:23Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-14T23:32:52Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-14T21:28:57Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-14T23:33:28Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-14T23:33:43Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-14T21:29:07Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-14T21:26:40Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-14T21:24:26Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-14T21:22:43Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-15T04:03:52Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-14T19:07:30Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-15T03:38:30Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-15T03:34:06Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-15T03:39:30Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-14T21:42:00Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-14T21:25:36Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-14T19:19:06Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-14T19:19:34Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-14T19:03:41Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-15",
+      "date": "2026-12-29",
       "total": 56,
       "byType": {
-        "commit": 27,
-        "create": 2,
-        "delete": 1,
-        "pull request": 26
+        "commit": 37,
+        "create": 14,
+        "delete": 5
       },
       "byRepo": {
-        "localgovdrupal/vital-core-lgd-data": 6,
-        "mgifford/vital-core-data": 9,
-        "mgifford/occ": 32,
-        "mgifford/vital-core-nsf-data": 7,
-        "mgifford/record-a-goose-sighting": 1,
-        "mgifford/open-scans": 1
+        "mgifford/vital-core-data": 2,
+        "localgovdrupal/vital-core-lgd-data": 9,
+        "mgifford/vital-core-nsf-data": 9,
+        "mgifford/marp-live": 4,
+        "mgifford/ACCESSIBILITY.md": 2,
+        "mgifford/SUSTAINABILITY.md": 2,
+        "mgifford/STYLES.md": 4,
+        "mgifford/open-scans": 3,
+        "mgifford/ox.ca": 5,
+        "mgifford/pdf-crawler": 3,
+        "mgifford/tune-my-repos": 3,
+        "mgifford/Containers-Hamlet": 3,
+        "mgifford/drupal-core": 1,
+        "mgifford/FOSDEM-website": 1,
+        "mgifford/occ": 4,
+        "mgifford/contrast-plus": 1
       },
       "events": [
         {
           "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-16T04:47:10Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-16T04:41:48Z"
-        },
-        {
-          "type": "commit",
           "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-16T04:08:52Z"
+          "timestamp": "2026-12-29T20:29:04Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-12-29T20:25:42Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-12-29T20:26:11Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-12-29T17:43:05Z"
         },
         {
           "type": "create",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T19:10:48Z"
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-29T16:51:01Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T19:00:29Z"
+          "repo": "mgifford/ACCESSIBILITY.md",
+          "timestamp": "2026-12-29T16:40:18Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/SUSTAINABILITY.md",
+          "timestamp": "2026-12-29T16:23:54Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-29T16:38:18Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/ACCESSIBILITY.md",
+          "timestamp": "2026-12-29T16:18:38Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-12-29T16:46:19Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/STYLES.md",
+          "timestamp": "2026-12-29T15:57:32Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-12-29T16:04:27Z"
         },
         {
           "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T18:48:51Z"
+          "repo": "mgifford/ox.ca",
+          "timestamp": "2026-12-29T16:04:10Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-16T00:53:16Z"
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-12-29T15:45:13Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/SUSTAINABILITY.md",
+          "timestamp": "2026-12-29T16:18:39Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T17:05:11Z"
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-29T16:00:12Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-12-29T16:00:03Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-29T16:14:47Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-29T16:12:05Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-12-29T15:51:45Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/ox.ca",
+          "timestamp": "2026-12-29T15:49:15Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/STYLES.md",
+          "timestamp": "2026-12-29T16:02:45Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-12-29T16:04:28Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/tune-my-repos",
+          "timestamp": "2026-12-29T16:03:30Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/STYLES.md",
+          "timestamp": "2026-12-29T16:00:11Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/ox.ca",
+          "timestamp": "2026-12-29T15:19:14Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/ox.ca",
+          "timestamp": "2026-12-29T16:00:07Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-12-29T15:56:13Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/Containers-Hamlet",
+          "timestamp": "2026-12-29T15:08:42Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core",
+          "timestamp": "2026-12-29T15:49:32Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/tune-my-repos",
+          "timestamp": "2026-12-29T15:00:49Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/ox.ca",
+          "timestamp": "2026-12-29T15:41:37Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/FOSDEM-website",
+          "timestamp": "2026-12-29T15:20:34Z"
         },
         {
           "type": "create",
           "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T16:50:25Z"
+          "timestamp": "2026-12-29T15:14:55Z"
         },
         {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-15T23:14:27Z"
+          "type": "delete",
+          "repo": "mgifford/Containers-Hamlet",
+          "timestamp": "2026-12-29T15:14:01Z"
         },
         {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-15T05:59:29Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-15T05:46:02Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-15T07:14:59Z"
+          "type": "create",
+          "repo": "mgifford/Containers-Hamlet",
+          "timestamp": "2026-12-29T15:12:52Z"
         },
         {
           "type": "commit",
           "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T17:09:55Z"
+          "timestamp": "2026-12-29T14:50:29Z"
         },
         {
           "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-15T05:39:40Z"
+          "repo": "mgifford/contrast-plus",
+          "timestamp": "2026-12-29T15:02:43Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/tune-my-repos",
+          "timestamp": "2026-12-29T14:49:58Z"
         },
         {
           "type": "commit",
           "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T16:19:23Z"
+          "timestamp": "2026-12-29T15:07:25Z"
         },
         {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-15T16:15:08Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-15T07:22:34Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-15T07:11:00Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-15T07:09:34Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-15T07:08:35Z"
+          "type": "create",
+          "repo": "mgifford/occ",
+          "timestamp": "2026-12-29T14:49:57Z"
         },
         {
           "type": "commit",
           "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-16T04:01:26Z"
+          "timestamp": "2026-12-29T17:41:38Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-12-29T17:37:44Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-12-29T17:37:33Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-12-29T14:12:33Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-12-29T14:04:54Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-12-29T16:56:45Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-12-29T13:01:36Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-12-29T16:51:47Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-12-29T12:58:25Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-29T16:37:03Z"
         },
         {
           "type": "commit",
           "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-16T04:49:38Z"
+          "timestamp": "2026-12-29T13:30:30Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-16T03:10:22Z"
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-29T16:21:56Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-16T03:56:12Z"
+          "repo": "mgifford/STYLES.md",
+          "timestamp": "2026-12-29T16:12:13Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-15T05:34:23Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-16T01:38:49Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T23:21:19Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T23:19:57Z",
-          "number": 132
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T21:26:00Z",
-          "number": 131
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-15T07:37:02Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T20:22:12Z",
-          "number": 131
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T19:26:43Z",
-          "number": 130
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T19:23:20Z",
-          "number": 130
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T19:17:29Z",
-          "number": 129
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T19:14:37Z",
-          "number": 129
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T19:12:32Z",
-          "number": 128
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T19:10:50Z",
-          "number": 128
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T19:00:28Z",
-          "number": 127
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T18:50:28Z",
-          "number": 127
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T18:48:47Z",
-          "number": 126
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T18:45:32Z",
-          "number": 126
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-12-29T12:59:28Z"
         },
         {
           "type": "commit",
           "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-15T05:36:37Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T18:04:20Z",
-          "number": 125
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T18:01:05Z",
-          "number": 125
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T17:22:41Z",
-          "number": 124
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T17:18:54Z",
-          "number": 124
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T17:18:06Z",
-          "number": 123
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T17:03:13Z",
-          "number": 123
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T16:56:18Z",
-          "number": 122
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T16:50:34Z",
-          "number": 122
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/record-a-goose-sighting",
-          "timestamp": "2026-12-15T16:39:17Z",
-          "number": 33
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T15:56:56Z",
-          "number": 121
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T13:56:42Z",
-          "number": 120
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-15T13:55:11Z",
-          "number": 517
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-15T13:51:51Z",
-          "number": 120
+          "timestamp": "2026-12-29T12:58:32Z"
         }
       ]
     },
     {
-      "date": "2026-12-16",
-      "total": 68,
+      "date": "2026-12-30",
+      "total": 244,
       "byType": {
-        "commit": 28,
-        "delete": 3,
-        "create": 4,
-        "pull request": 24,
-        "issue": 3,
-        "issue comment": 6
+        "commit": 42,
+        "create": 11,
+        "delete": 12,
+        "pull request": 105,
+        "issue comment": 31,
+        "issue": 39,
+        "pr review comment": 2,
+        "pr review": 2
       },
       "byRepo": {
-        "mgifford/occ": 23,
-        "mgifford/open-scans": 21,
-        "mgifford/oln": 7,
-        "mgifford/vital-core-nsf-data": 6,
-        "mgifford/vital-core-data": 3,
-        "localgovdrupal/vital-core-lgd-data": 7,
-        "w3c/sustainableweb-ig": 1
+        "mgifford/wai-yaml-ld": 1,
+        "mgifford/vital-core-nsf-data": 9,
+        "mgifford/w3c-a11y-maturity-model": 1,
+        "mgifford/pdf-crawler": 27,
+        "mgifford/marp-live": 68,
+        "mgifford/tune-my-repos": 9,
+        "mgifford/a11y-svg": 4,
+        "mgifford/open-susty-scans": 14,
+        "mgifford/SUSTAINABILITY.md": 3,
+        "localgovdrupal/vital-core-lgd-data": 3,
+        "mgifford/OpenWealth": 4,
+        "mgifford/inclusive-emergency-readiness": 11,
+        "mgifford/top-task-finder": 4,
+        "mgifford/occ": 17,
+        "mgifford/ACCESSIBILITY.md": 12,
+        "mgifford/permutations": 23,
+        "mgifford/We4Authors": 3,
+        "mgifford/open-scans": 8,
+        "mgifford/accessible-buildings": 4,
+        "mgifford/drupal-core-lab": 13,
+        "Open-Climate-Resilience-Policies/OCRP": 2,
+        "mgifford/FOSDEM-website": 4
       },
       "events": [
         {
           "type": "commit",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-17T02:51:04Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-17T02:40:36Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-17T02:00:42Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T22:07:12Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/oln",
-          "timestamp": "2026-12-17T02:31:26Z"
+          "repo": "mgifford/wai-yaml-ld",
+          "timestamp": "2026-12-30T21:49:01Z"
         },
         {
           "type": "commit",
           "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-16T17:56:08Z"
+          "timestamp": "2026-12-30T13:16:26Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-16T18:04:11Z"
+          "repo": "mgifford/w3c-a11y-maturity-model",
+          "timestamp": "2026-12-30T21:37:09Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/oln",
-          "timestamp": "2026-12-16T17:56:38Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-16T16:22:47Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-16T22:08:25Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-16T16:26:56Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-17T02:51:05Z"
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T09:49:25Z"
         },
         {
           "type": "create",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T21:25:40Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T21:29:45Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-16T15:37:36Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-16T15:36:11Z"
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T09:49:05Z"
         },
         {
           "type": "create",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-17T02:49:00Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T02:48:00Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-16T14:22:22Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-16T19:19:06Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-16T19:12:56Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-17T02:00:41Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-17T02:51:02Z",
-          "number": 138
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-17T02:49:03Z",
-          "number": 138
+          "repo": "mgifford/tune-my-repos",
+          "timestamp": "2026-12-30T09:47:27Z"
         },
         {
           "type": "create",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-17T02:32:18Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-17T02:40:35Z",
-          "number": 137
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-17T02:32:24Z",
-          "number": 137
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/oln",
-          "timestamp": "2026-12-17T02:04:25Z",
-          "number": 147
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/oln",
-          "timestamp": "2026-12-17T02:03:43Z",
-          "number": 147
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-17T02:00:40Z",
-          "number": 520
+          "repo": "mgifford/a11y-svg",
+          "timestamp": "2026-12-30T09:47:25Z"
         },
         {
           "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-16T18:09:34Z"
+          "repo": "mgifford/open-susty-scans",
+          "timestamp": "2026-12-30T09:42:36Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T17:59:42Z"
+          "repo": "mgifford/SUSTAINABILITY.md",
+          "timestamp": "2026-12-30T09:39:07Z"
         },
         {
           "type": "create",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-16T17:37:55Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-16T21:25:35Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-16T21:27:55Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T21:25:55Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-16T22:06:52Z",
-          "number": 136
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-16T22:04:34Z",
-          "number": 136
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T22:02:03Z",
-          "number": 520
-        },
-        {
-          "type": "issue",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T21:30:23Z",
-          "title": "SCAN: https://thailand.go.th",
-          "number": 457,
-          "url": "https://github.com/mgifford/open-scans/issues/457"
-        },
-        {
-          "type": "issue",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T21:30:13Z",
-          "title": "SCAN: https://depa.or.th",
-          "number": 456,
-          "url": "https://github.com/mgifford/open-scans/issues/456"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T21:29:44Z",
-          "number": 519
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-16T21:28:12Z",
-          "number": 135
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T21:25:46Z",
-          "number": 519
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-16T21:25:34Z",
-          "number": 134
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-16T09:59:37Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-16T18:00:20Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-16T18:00:50Z",
-          "number": 135
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T17:59:40Z",
-          "number": 518
-        },
-        {
-          "type": "issue",
-          "repo": "mgifford/oln",
-          "timestamp": "2026-12-16T17:56:38Z",
-          "title": "Link check: recorded sources need attention",
-          "number": 145,
-          "url": "https://github.com/mgifford/oln/issues/145"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/oln",
-          "timestamp": "2026-12-16T17:56:37Z",
-          "number": 146
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-16T14:28:56Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-16T17:55:12Z",
-          "number": 134
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-16T17:49:48Z",
-          "number": 133
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/oln",
-          "timestamp": "2026-12-16T17:48:43Z",
-          "number": 146
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T16:00:45Z"
         },
         {
           "type": "commit",
           "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-16T14:23:58Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T17:41:53Z",
-          "number": 518
-        },
-        {
-          "type": "issue comment",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T17:41:12Z",
-          "title": "WEDNESDAY: ALL Complete audit - Acme Widgets",
-          "number": 496,
-          "url": "https://github.com/mgifford/open-scans/issues/496"
-        },
-        {
-          "type": "issue comment",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T17:41:10Z",
-          "title": "TUESDAY: ALL Complete audit - Accessible University After",
-          "number": 495,
-          "url": "https://github.com/mgifford/open-scans/issues/495"
-        },
-        {
-          "type": "issue comment",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T17:41:09Z",
-          "title": "TUESDAY: ALL Complete audit - Accessible University Before",
-          "number": 494,
-          "url": "https://github.com/mgifford/open-scans/issues/494"
-        },
-        {
-          "type": "issue comment",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T17:41:07Z",
-          "title": "MONDAY: ALL Complete audit - W3C Before and After Demonstration",
-          "number": 493,
-          "url": "https://github.com/mgifford/open-scans/issues/493"
-        },
-        {
-          "type": "issue comment",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T17:41:05Z",
-          "title": "MONDAY: LocalGov Drupal",
-          "number": 38,
-          "url": "https://github.com/mgifford/open-scans/issues/38"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-16T17:38:04Z",
-          "number": 133
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-16T17:33:18Z",
-          "number": 517
-        },
-        {
-          "type": "issue comment",
-          "repo": "w3c/sustainableweb-ig",
-          "timestamp": "2026-12-16T15:05:31Z",
-          "title": "Publish WSG as Statement",
-          "number": 312,
-          "url": "https://github.com/w3c/sustainableweb-ig/issues/312"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-16T14:03:19Z",
-          "number": 132
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-data",
-          "timestamp": "2026-12-16T06:08:38Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-16T06:06:40Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-17",
-      "total": 103,
-      "byType": {
-        "delete": 79,
-        "create": 1,
-        "commit": 23
-      },
-      "byRepo": {
-        "mgifford/occ": 80,
-        "mgifford/record-a-goose-sighting": 1,
-        "localgovdrupal/vital-core-lgd-data": 19,
-        "mgifford/OpenWealth": 1,
-        "mgifford/vital-core-nsf-data": 2
-      },
-      "events": [
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:31Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:29Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:26Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:25Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:25Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:23Z"
-        },
-        {
-          "type": "create",
-          "repo": "mgifford/record-a-goose-sighting",
-          "timestamp": "2026-12-18T02:05:43Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:36Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:36Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:35Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:32Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:29Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:28Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:27Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:24Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:24Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T16:15:30Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:37Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:37Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:36Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:34Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:33Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:30Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:30Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:24Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:24Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:24Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:23Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:36Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:35Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:34Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:33Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:28Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:27Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:26Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:25Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:23Z"
+          "timestamp": "2026-12-30T13:16:54Z"
         },
         {
           "type": "commit",
           "repo": "mgifford/OpenWealth",
-          "timestamp": "2026-12-18T01:39:01Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:35Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:34Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:34Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:30Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:29Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:28Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:23Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:23Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:23Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:22Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:35Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:34Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:34Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:34Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:33Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:32Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:31Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:28Z"
+          "timestamp": "2026-12-30T10:06:21Z"
         },
         {
           "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T12:07:37Z"
+          "repo": "mgifford/open-susty-scans",
+          "timestamp": "2026-12-30T09:09:42Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/inclusive-emergency-readiness",
+          "timestamp": "2026-12-30T15:28:45Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/top-task-finder",
+          "timestamp": "2026-12-30T15:28:31Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/occ",
+          "timestamp": "2026-12-30T09:42:59Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/ACCESSIBILITY.md",
+          "timestamp": "2026-12-30T09:38:54Z"
         },
         {
           "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T12:04:07Z"
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T15:19:21Z"
         },
         {
           "type": "commit",
           "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-17T18:02:29Z"
+          "timestamp": "2026-12-30T15:05:55Z"
         },
         {
-          "type": "commit",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:25:09Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:36Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:32Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:32Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:31Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:30Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:30Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:27Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:28Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:26Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:24Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-18T01:46:29Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T16:24:24Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:36Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:31Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:31Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:29Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:30Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:29Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:27Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:27Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:26Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:25Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:25Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:37Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:37Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:35Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:33Z"
-        },
-        {
-          "type": "delete",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T02:24:27Z"
+          "type": "pull request",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-31T02:30:56Z",
+          "number": 16
         },
         {
           "type": "commit",
           "repo": "mgifford/vital-core-nsf-data",
-          "timestamp": "2026-12-18T01:47:04Z"
+          "timestamp": "2026-12-30T12:09:25Z"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-31T02:28:29Z",
+          "title": "Phase 8: Upstream collaboration, licensing, documentation and feature parity verification",
+          "number": 16,
+          "url": "https://github.com/mgifford/marp-live/issues/16"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-31T02:28:27Z",
+          "title": "Extract reusable Marp accessibility and editorial diagnostics for upstream integrations",
+          "number": 52,
+          "url": "https://github.com/mgifford/marp-live/issues/52"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-31T02:24:50Z",
+          "number": 72
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-31T02:22:14Z",
+          "number": 15
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-31T02:21:44Z",
+          "number": 71
         },
         {
           "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T14:32:29Z"
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T14:32:55Z"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-31T01:20:17Z",
+          "title": "Extract reusable Marp accessibility and editorial diagnostics for upstream integrations",
+          "number": 52,
+          "url": "https://github.com/mgifford/marp-live/issues/52"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-31T01:18:57Z",
+          "number": 15
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-31T01:15:39Z",
+          "number": 71
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-31T01:12:24Z",
+          "number": 14
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-31T01:09:37Z",
+          "number": 70
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-31T00:47:15Z",
+          "title": "Extract reusable Marp accessibility and editorial diagnostics for upstream integrations",
+          "number": 52,
+          "url": "https://github.com/mgifford/marp-live/issues/52"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-31T00:43:38Z",
+          "number": 70
         },
         {
           "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T18:03:10Z"
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T10:10:11Z"
         },
         {
           "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T15:37:35Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T11:15:06Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T09:50:00Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T09:54:40Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T14:29:17Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T15:27:16Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T16:18:44Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T11:21:54Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T11:21:09Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T09:51:49Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T15:26:06Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-17T14:25:08Z"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-18",
-      "total": 38,
-      "byType": {
-        "create": 3,
-        "commit": 16,
-        "delete": 1,
-        "pull request": 17,
-        "issue": 1
-      },
-      "byRepo": {
-        "mgifford/oln": 5,
-        "localgovdrupal/vital-core-lgd-data": 12,
-        "mgifford/Funding-FOSS": 4,
-        "mgifford/occ": 11,
-        "mgifford/record-a-goose-sighting": 4,
-        "mgifford/accessibility-skills": 1,
-        "mgifford/open-scans": 1
-      },
-      "events": [
-        {
-          "type": "create",
-          "repo": "mgifford/oln",
-          "timestamp": "2026-12-19T02:09:28Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-18T11:45:03Z"
-        },
-        {
-          "type": "commit",
-          "repo": "mgifford/oln",
-          "timestamp": "2026-12-19T01:25:42Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-18T13:56:24Z"
+          "repo": "mgifford/a11y-svg",
+          "timestamp": "2026-12-30T10:07:01Z"
         },
         {
           "type": "delete",
-          "repo": "mgifford/oln",
-          "timestamp": "2026-12-19T00:54:44Z"
+          "repo": "mgifford/We4Authors",
+          "timestamp": "2026-12-30T10:06:42Z"
         },
         {
           "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-18T16:08:50Z"
+          "repo": "mgifford/tune-my-repos",
+          "timestamp": "2026-12-30T10:00:08Z"
         },
         {
           "type": "commit",
-          "repo": "mgifford/Funding-FOSS",
-          "timestamp": "2026-12-19T00:51:50Z"
+          "repo": "mgifford/open-susty-scans",
+          "timestamp": "2026-12-30T09:55:31Z"
         },
         {
           "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-18T16:05:51Z"
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-12-30T09:52:04Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/occ",
+          "timestamp": "2026-12-30T15:30:17Z"
         },
         {
           "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-18T14:00:29Z"
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T15:29:55Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/tune-my-repos",
+          "timestamp": "2026-12-30T15:29:15Z"
         },
         {
           "type": "create",
           "repo": "mgifford/occ",
-          "timestamp": "2026-12-19T00:43:00Z"
+          "timestamp": "2026-12-30T15:21:12Z"
         },
         {
           "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-18T09:41:39Z"
+          "repo": "mgifford/accessible-buildings",
+          "timestamp": "2026-12-30T10:09:35Z"
         },
         {
-          "type": "commit",
-          "repo": "mgifford/Funding-FOSS",
-          "timestamp": "2026-12-18T22:56:23Z"
+          "type": "delete",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T10:00:45Z"
         },
         {
-          "type": "commit",
-          "repo": "mgifford/Funding-FOSS",
-          "timestamp": "2026-12-18T22:04:39Z"
+          "type": "issue",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T22:59:21Z",
+          "title": "Architecture: modular renderer, shared presentation runtime and route-specific lazy loading",
+          "number": 51,
+          "url": "https://github.com/mgifford/marp-live/issues/51"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T22:59:19Z",
+          "number": 69
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-12-30T22:58:36Z",
+          "number": 208
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T22:57:59Z",
+          "number": 14
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T22:57:37Z",
+          "title": "Architecture: modular renderer, shared presentation runtime and route-specific lazy loading",
+          "number": 51,
+          "url": "https://github.com/mgifford/marp-live/issues/51"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-12-30T22:56:46Z",
+          "number": 208
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T22:53:15Z",
+          "number": 69
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T22:51:38Z",
+          "number": 13
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T22:51:40Z",
+          "title": "Phase 0 | Correct the mathematics and withdraw unsupported accessibility claims",
+          "number": 4,
+          "url": "https://github.com/mgifford/permutations/issues/4"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T22:46:07Z",
+          "title": "Architecture: modular renderer, shared presentation runtime and route-specific lazy loading",
+          "number": 51,
+          "url": "https://github.com/mgifford/marp-live/issues/51"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T22:44:24Z",
+          "number": 13
         },
         {
           "type": "create",
-          "repo": "mgifford/Funding-FOSS",
-          "timestamp": "2026-12-18T21:38:34Z"
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T09:47:09Z"
         },
         {
           "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-18T10:49:02Z"
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-12-30T15:03:47Z"
         },
         {
           "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-18T09:38:36Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-18T10:52:46Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-18T17:52:42Z"
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-18T10:55:32Z"
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-12-30T15:03:35Z"
         },
         {
           "type": "pull request",
-          "repo": "mgifford/oln",
-          "timestamp": "2026-12-19T02:14:17Z",
-          "number": 148
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T22:40:10Z",
+          "number": 68
         },
         {
           "type": "pull request",
-          "repo": "mgifford/oln",
-          "timestamp": "2026-12-19T02:09:35Z",
-          "number": 148
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T22:35:26Z",
+          "number": 68
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-12-30T09:39:59Z"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T22:22:56Z",
+          "title": "Involve people with disabilities as experts on whole journeys, not only automated scores",
+          "number": 12,
+          "url": "https://github.com/mgifford/permutations/issues/12"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T22:22:56Z",
+          "title": "Involve people with disabilities as experts on whole journeys, not only automated scores",
+          "number": 12,
+          "url": "https://github.com/mgifford/permutations/issues/12"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T22:22:56Z",
+          "title": "Involve people with disabilities as experts on whole journeys, not only automated scores",
+          "number": 12,
+          "url": "https://github.com/mgifford/permutations/issues/12"
         },
         {
           "type": "pull request",
-          "repo": "mgifford/record-a-goose-sighting",
-          "timestamp": "2026-12-19T01:15:23Z",
-          "number": 35
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T22:22:40Z",
+          "number": 67
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T22:19:17Z",
+          "title": "Architecture: modular renderer, shared presentation runtime and route-specific lazy loading",
+          "number": 51,
+          "url": "https://github.com/mgifford/marp-live/issues/51"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T22:14:54Z",
+          "number": 67
         },
         {
           "type": "pull request",
           "repo": "mgifford/occ",
-          "timestamp": "2026-12-19T01:13:10Z",
-          "number": 144
+          "timestamp": "2026-12-30T22:10:35Z",
+          "number": 217
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T22:10:23Z",
+          "title": "Phase 0 follow-up | Define what \"99 %\" measures, update AGENTS.md, and test locally",
+          "number": 11,
+          "url": "https://github.com/mgifford/permutations/issues/11"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T22:10:23Z",
+          "title": "Phase 0 follow-up | Define what \"99 %\" measures, update AGENTS.md, and test locally",
+          "number": 11,
+          "url": "https://github.com/mgifford/permutations/issues/11"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T22:10:22Z",
+          "title": "Phase 0 follow-up | Define what \"99 %\" measures, update AGENTS.md, and test locally",
+          "number": 11,
+          "url": "https://github.com/mgifford/permutations/issues/11"
         },
         {
           "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-19T01:06:29Z",
-          "number": 144
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T22:09:04Z",
+          "number": 66
         },
         {
           "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-19T01:00:47Z",
-          "number": 143
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T22:08:33Z",
+          "number": 349
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T22:02:52Z",
+          "title": "Architecture: modular renderer, shared presentation runtime and route-specific lazy loading",
+          "number": 51,
+          "url": "https://github.com/mgifford/marp-live/issues/51"
         },
         {
           "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-19T00:55:27Z",
-          "number": 143
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T21:58:43Z",
+          "number": 66
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T21:54:12Z",
+          "title": "Phase 1 | Extract and test the reliability calculations",
+          "number": 5,
+          "url": "https://github.com/mgifford/permutations/issues/5"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T21:54:11Z",
+          "title": "Phase 0 | Correct the mathematics and withdraw unsupported accessibility claims",
+          "number": 4,
+          "url": "https://github.com/mgifford/permutations/issues/4"
         },
         {
           "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-19T00:46:40Z",
-          "number": 142
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/record-a-goose-sighting",
-          "timestamp": "2026-12-19T00:46:40Z",
-          "number": 35
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-19T00:43:07Z",
-          "number": 142
-        },
-        {
-          "type": "commit",
-          "repo": "localgovdrupal/vital-core-lgd-data",
-          "timestamp": "2026-12-18T15:28:38Z"
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/accessibility-skills",
-          "timestamp": "2026-12-18T21:59:46Z",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T21:52:59Z",
           "number": 65
         },
         {
           "type": "pull request",
           "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T21:42:49Z",
-          "number": 141
+          "timestamp": "2026-12-30T21:52:11Z",
+          "number": 217
         },
         {
           "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T21:37:51Z",
-          "number": 141
+          "repo": "mgifford/inclusive-emergency-readiness",
+          "timestamp": "2026-12-30T21:51:36Z",
+          "number": 107
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T21:50:37Z",
+          "title": "Architecture: modular renderer, shared presentation runtime and route-specific lazy loading",
+          "number": 51,
+          "url": "https://github.com/mgifford/marp-live/issues/51"
         },
         {
           "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T21:31:11Z",
-          "number": 140
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T21:50:03Z",
+          "number": 349
         },
         {
-          "type": "pull request",
-          "repo": "mgifford/occ",
-          "timestamp": "2026-12-18T20:59:00Z",
-          "number": 140
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/record-a-goose-sighting",
-          "timestamp": "2026-12-18T20:31:49Z",
-          "number": 34
-        },
-        {
-          "type": "pull request",
-          "repo": "mgifford/record-a-goose-sighting",
-          "timestamp": "2026-12-18T18:47:52Z",
-          "number": 34
+          "type": "issue comment",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T21:48:37Z",
+          "title": "SCAN: https://www.volstate.edu/about-us",
+          "number": 245,
+          "url": "https://github.com/mgifford/pdf-crawler/issues/245"
         },
         {
           "type": "issue",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T21:48:38Z",
+          "title": "SCAN: https://www.volstate.edu/about-us",
+          "number": 245,
+          "url": "https://github.com/mgifford/pdf-crawler/issues/245"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T21:48:13Z",
+          "title": "SCAN: https://www.usds.gov/ BLOOM",
+          "number": 262,
+          "url": "https://github.com/mgifford/pdf-crawler/issues/262"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T21:48:07Z",
+          "title": "SCAN: https://www.usds.gov/ BLOOM",
+          "number": 262,
+          "url": "https://github.com/mgifford/pdf-crawler/issues/262"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/inclusive-emergency-readiness",
+          "timestamp": "2026-12-30T21:47:06Z",
+          "number": 107
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T21:46:59Z",
+          "number": 65
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/inclusive-emergency-readiness",
+          "timestamp": "2026-12-30T21:46:43Z",
+          "number": 106
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/occ",
+          "timestamp": "2026-12-30T21:45:57Z",
+          "number": 216
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-12-30T14:33:54Z"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/inclusive-emergency-readiness",
+          "timestamp": "2026-12-30T21:44:36Z",
+          "number": 106
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/ACCESSIBILITY.md",
+          "timestamp": "2026-12-30T21:43:54Z",
+          "title": "Request: link remove drop shadows to processing cost",
+          "number": 192,
+          "url": "https://github.com/mgifford/ACCESSIBILITY.md/issues/192"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/ACCESSIBILITY.md",
+          "timestamp": "2026-12-30T21:43:52Z",
+          "title": "Request: sentence case and a low-vision font as typography options",
+          "number": 191,
+          "url": "https://github.com/mgifford/ACCESSIBILITY.md/issues/191"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/ACCESSIBILITY.md",
+          "timestamp": "2026-12-30T21:43:49Z",
+          "title": "Request: pause for moving content with a page-level control",
+          "number": 190,
+          "url": "https://github.com/mgifford/ACCESSIBILITY.md/issues/190"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/ACCESSIBILITY.md",
+          "timestamp": "2026-12-30T21:43:24Z",
+          "title": "Request: captions and transcripts as user settings",
+          "number": 189,
+          "url": "https://github.com/mgifford/ACCESSIBILITY.md/issues/189"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/ACCESSIBILITY.md",
+          "timestamp": "2026-12-30T21:43:21Z",
+          "title": "Request: text size and spacing checked together",
+          "number": 188,
+          "url": "https://github.com/mgifford/ACCESSIBILITY.md/issues/188"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/ACCESSIBILITY.md",
+          "timestamp": "2026-12-30T21:43:16Z",
+          "title": "Request: worked example for a theme selector and named dark colour sets",
+          "number": 187,
+          "url": "https://github.com/mgifford/ACCESSIBILITY.md/issues/187"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T21:42:53Z",
+          "number": 64
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/ACCESSIBILITY.md",
+          "timestamp": "2026-12-30T21:42:49Z",
+          "title": "Request: wording for on and off switch states",
+          "number": 186,
+          "url": "https://github.com/mgifford/ACCESSIBILITY.md/issues/186"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/ACCESSIBILITY.md",
+          "timestamp": "2026-12-30T21:42:46Z",
+          "title": "Request: preference storage without a flash of the wrong theme",
+          "number": 185,
+          "url": "https://github.com/mgifford/ACCESSIBILITY.md/issues/185"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/ACCESSIBILITY.md",
+          "timestamp": "2026-12-30T21:42:43Z",
+          "title": "Request: guide for an accessibility settings panel",
+          "number": 184,
+          "url": "https://github.com/mgifford/ACCESSIBILITY.md/issues/184"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-12-30T17:22:46Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-12-30T17:21:12Z"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T21:36:32Z",
+          "title": "Phase 6 | Pilot scanner, design system and procurement integrations",
+          "number": 10,
+          "url": "https://github.com/mgifford/permutations/issues/10"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T21:36:27Z",
+          "title": "Phase 5 | Validate journey assumptions with Record a Goose Sighting",
+          "number": 9,
+          "url": "https://github.com/mgifford/permutations/issues/9"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T21:36:24Z",
+          "title": "Phase 4 | Support branching journeys and reproducible simulations",
+          "number": 8,
+          "url": "https://github.com/mgifford/permutations/issues/8"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T21:36:20Z",
+          "title": "Phase 3 | Separate barrier exposure, recovery, effort and completion",
+          "number": 7,
+          "url": "https://github.com/mgifford/permutations/issues/7"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T21:36:04Z",
+          "title": "Phase 2 | Model conditional risk, correlated barriers and overlapping needs",
+          "number": 6,
+          "url": "https://github.com/mgifford/permutations/issues/6"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T21:35:58Z",
+          "title": "Phase 1 | Extract and test the reliability calculations",
+          "number": 5,
+          "url": "https://github.com/mgifford/permutations/issues/5"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/permutations",
+          "timestamp": "2026-12-30T21:35:52Z",
+          "title": "Phase 0 | Correct the mathematics and withdraw unsupported accessibility claims",
+          "number": 4,
+          "url": "https://github.com/mgifford/permutations/issues/4"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-12-30T16:28:59Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-12-30T11:16:12Z"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T19:41:14Z",
+          "title": "Architecture: modular renderer, shared presentation runtime and route-specific lazy loading",
+          "number": 51,
+          "url": "https://github.com/mgifford/marp-live/issues/51"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/occ",
+          "timestamp": "2026-12-30T19:37:28Z",
+          "title": "Replace broken Martin Fowler and GovStack links",
+          "number": 216,
+          "url": "https://github.com/mgifford/occ/pull/216"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T19:37:19Z",
+          "number": 64
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/occ",
+          "timestamp": "2026-12-30T19:36:27Z",
+          "number": 216
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T19:35:22Z",
+          "title": "SCAN: https://www.princegeorge.ca/",
+          "number": 328,
+          "url": "https://github.com/mgifford/pdf-crawler/issues/328"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T19:35:17Z",
+          "title": "SCAN: https://www.princegeorge.ca/",
+          "number": 328,
+          "url": "https://github.com/mgifford/pdf-crawler/issues/328"
+        },
+        {
+          "type": "pull request",
           "repo": "mgifford/open-scans",
-          "timestamp": "2026-12-18T14:35:09Z",
-          "title": "SCAN: https://digitalservicescoalition.org/",
-          "number": 521,
-          "url": "https://github.com/mgifford/open-scans/issues/521"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-19",
-      "total": 5,
-      "byType": {
-        "pull request": 4,
-        "watch": 1
-      },
-      "byRepo": {
-        "mgifford/occ": 2,
-        "mgifford/dpg-dpi-govstack-map": 2,
-        "kakoni/awesome-healthcare": 1
-      },
-      "events": [
+          "timestamp": "2026-12-30T19:33:30Z",
+          "number": 591
+        },
         {
           "type": "pull request",
+          "repo": "Open-Climate-Resilience-Policies/OCRP",
+          "timestamp": "2026-12-30T19:31:48Z",
+          "number": 45
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T19:31:08Z",
+          "number": 63
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/tune-my-repos",
+          "timestamp": "2026-12-30T19:29:51Z",
+          "number": 205
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T10:58:39Z"
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-12-30T10:44:04Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T15:28:52Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/top-task-finder",
+          "timestamp": "2026-12-30T15:28:30Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-12-30T10:01:44Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T10:01:02Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T09:47:41Z"
+        },
+        {
+          "type": "create",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-12-30T09:46:48Z"
+        },
+        {
+          "type": "create",
           "repo": "mgifford/occ",
-          "timestamp": "2026-12-19T15:38:54Z",
-          "number": 145
+          "timestamp": "2026-12-30T09:45:40Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-12-30T09:40:36Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/SUSTAINABILITY.md",
+          "timestamp": "2026-12-30T09:39:09Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/FOSDEM-website",
+          "timestamp": "2026-12-30T09:38:26Z"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T16:04:25Z",
+          "title": "Architecture: modular renderer, shared presentation runtime and route-specific lazy loading",
+          "number": 51,
+          "url": "https://github.com/mgifford/marp-live/issues/51"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T16:00:48Z",
+          "number": 63
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-12-30T11:17:03Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-12-30T11:16:02Z"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/tune-my-repos",
+          "timestamp": "2026-12-30T15:53:57Z",
+          "number": 205
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T15:53:40Z",
+          "number": 348
         },
         {
           "type": "pull request",
           "repo": "mgifford/occ",
-          "timestamp": "2026-12-19T15:35:17Z",
-          "number": 145
+          "timestamp": "2026-12-30T15:30:15Z",
+          "number": 215
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/occ",
+          "timestamp": "2026-12-30T15:30:17Z",
+          "title": "MCP Worker: report degraded health honestly and add request and upstream limits",
+          "number": 207,
+          "url": "https://github.com/mgifford/occ/issues/207"
         },
         {
           "type": "pull request",
-          "repo": "mgifford/dpg-dpi-govstack-map",
-          "timestamp": "2026-12-19T15:34:22Z",
+          "repo": "mgifford/tune-my-repos",
+          "timestamp": "2026-12-30T15:29:14Z",
+          "number": 204
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T15:28:51Z",
+          "number": 347
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/inclusive-emergency-readiness",
+          "timestamp": "2026-12-30T15:28:42Z",
+          "number": 105
+        },
+        {
+          "type": "pull request",
+          "repo": "Open-Climate-Resilience-Policies/OCRP",
+          "timestamp": "2026-12-30T15:28:31Z",
+          "number": 45
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/top-task-finder",
+          "timestamp": "2026-12-30T15:28:29Z",
+          "number": 64
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T08:59:37Z"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T15:23:30Z",
+          "number": 348
+        },
+        {
+          "type": "pr review comment",
+          "repo": "mgifford/inclusive-emergency-readiness",
+          "timestamp": "2026-12-30T15:22:00Z",
+          "number": 105
+        },
+        {
+          "type": "pr review comment",
+          "repo": "mgifford/inclusive-emergency-readiness",
+          "timestamp": "2026-12-30T15:21:59Z",
+          "number": 105
+        },
+        {
+          "type": "pr review",
+          "repo": "mgifford/inclusive-emergency-readiness",
+          "timestamp": "2026-12-30T15:22:00Z",
+          "number": 105
+        },
+        {
+          "type": "pr review",
+          "repo": "mgifford/inclusive-emergency-readiness",
+          "timestamp": "2026-12-30T15:21:59Z",
+          "number": 105
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/inclusive-emergency-readiness",
+          "timestamp": "2026-12-30T15:21:14Z",
+          "number": 105
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T15:21:14Z",
+          "number": 347
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/top-task-finder",
+          "timestamp": "2026-12-30T15:21:14Z",
+          "number": 64
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/tune-my-repos",
+          "timestamp": "2026-12-30T15:21:14Z",
+          "number": 204
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/occ",
+          "timestamp": "2026-12-30T15:21:14Z",
+          "number": 215
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T15:19:20Z",
+          "number": 62
+        },
+        {
+          "type": "commit",
+          "repo": "localgovdrupal/vital-core-lgd-data",
+          "timestamp": "2026-12-30T10:49:54Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/vital-core-nsf-data",
+          "timestamp": "2026-12-30T10:37:54Z"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T14:49:01Z",
+          "title": "Architecture: modular renderer, shared presentation runtime and route-specific lazy loading",
+          "number": 51,
+          "url": "https://github.com/mgifford/marp-live/issues/51"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T14:41:07Z",
+          "number": 62
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-12-30T14:39:39Z",
+          "number": 207
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-12-30T14:34:16Z",
+          "number": 207
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/occ",
+          "timestamp": "2026-12-30T14:34:11Z",
+          "number": 214
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T14:32:54Z",
+          "number": 61
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/OpenWealth",
+          "timestamp": "2026-12-30T10:06:23Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T10:01:04Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T10:00:44Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/accessible-buildings",
+          "timestamp": "2026-12-30T10:00:37Z"
+        },
+        {
+          "type": "delete",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-12-30T09:52:06Z"
+        },
+        {
+          "type": "commit",
+          "repo": "mgifford/open-susty-scans",
+          "timestamp": "2026-12-30T09:45:51Z"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T12:58:55Z",
+          "number": 60
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T11:39:00Z",
+          "title": "Marp compatibility contract: shared golden decks and cross-tool regression CI",
+          "number": 59,
+          "url": "https://github.com/mgifford/marp-live/issues/59"
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T11:38:59Z",
+          "title": "Prevent merged PRs from missing main: branch-target and deployment evidence guard",
+          "number": 53,
+          "url": "https://github.com/mgifford/marp-live/issues/53"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T11:34:43Z",
           "number": 61
         },
         {
           "type": "pull request",
-          "repo": "mgifford/dpg-dpi-govstack-map",
-          "timestamp": "2026-12-19T14:51:42Z",
-          "number": 59
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T11:21:28Z",
+          "number": 60
         },
         {
-          "type": "watch",
-          "repo": "kakoni/awesome-healthcare",
-          "timestamp": "2026-12-19T13:49:40Z"
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-12-30T11:15:40Z",
+          "number": 206
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-12-30T11:00:55Z",
+          "number": 591
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T11:00:50Z",
+          "title": "Marp compatibility contract: shared golden decks and cross-tool regression CI",
+          "number": 59,
+          "url": "https://github.com/mgifford/marp-live/issues/59"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T10:58:53Z",
+          "number": 58
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T10:58:38Z",
+          "number": 57
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T10:20:28Z",
+          "title": "Prevent merged PRs from missing main: branch-target and deployment evidence guard",
+          "number": 53,
+          "url": "https://github.com/mgifford/marp-live/issues/53"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T10:15:47Z",
+          "number": 58
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/FOSDEM-website",
+          "timestamp": "2026-12-30T10:12:26Z",
+          "title": "Comparison lab: discover and navigate all reviewed Before/After accessibility findings",
+          "number": 49,
+          "url": "https://github.com/mgifford/FOSDEM-website/issues/49"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T10:12:04Z",
+          "number": 57
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T10:10:25Z",
+          "number": 56
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T10:10:09Z",
+          "number": 50
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/occ",
+          "timestamp": "2026-12-30T10:07:52Z",
+          "number": 214
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/a11y-svg",
+          "timestamp": "2026-12-30T10:07:00Z",
+          "number": 81
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/We4Authors",
+          "timestamp": "2026-12-30T10:06:40Z",
+          "number": 1
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/OpenWealth",
+          "timestamp": "2026-12-30T10:06:20Z",
+          "number": 24
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/accessible-buildings",
+          "timestamp": "2026-12-30T10:06:03Z",
+          "number": 106
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T10:05:55Z",
+          "title": "SCAN: https://www.access-board.gov/",
+          "number": 140,
+          "url": "https://github.com/mgifford/pdf-crawler/issues/140"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T10:05:54Z",
+          "title": "SCAN: https://www.access-board.gov/",
+          "number": 140,
+          "url": "https://github.com/mgifford/pdf-crawler/issues/140"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-12-30T10:01:43Z",
+          "number": 205
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T10:01:01Z",
+          "number": 346
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T10:00:42Z",
+          "number": 345
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/tune-my-repos",
+          "timestamp": "2026-12-30T10:00:07Z",
+          "number": 203
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T09:59:48Z",
+          "number": 56
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/FOSDEM-website",
+          "timestamp": "2026-12-30T09:54:32Z",
+          "number": 52
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T09:53:33Z",
+          "title": "Example should support dark mode",
+          "number": 23,
+          "url": "https://github.com/mgifford/marp-live/issues/23"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T09:53:13Z",
+          "title": "Evaluate Marp Core v5 lightweight engine and curated optional plugins",
+          "number": 55,
+          "url": "https://github.com/mgifford/marp-live/issues/55"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T09:53:10Z",
+          "title": "Marp project interchange: standard theme CSS, relative assets and CLI/VS Code/GitHub Pages handoff",
+          "number": 54,
+          "url": "https://github.com/mgifford/marp-live/issues/54"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T09:53:06Z",
+          "title": "Prevent merged PRs from missing main: branch-target and deployment evidence guard",
+          "number": 53,
+          "url": "https://github.com/mgifford/marp-live/issues/53"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T09:53:02Z",
+          "title": "Extract reusable Marp accessibility and editorial diagnostics for upstream integrations",
+          "number": 52,
+          "url": "https://github.com/mgifford/marp-live/issues/52"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T09:53:01Z",
+          "title": "Architecture: modular renderer, shared presentation runtime and route-specific lazy loading",
+          "number": 51,
+          "url": "https://github.com/mgifford/marp-live/issues/51"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-12-30T09:52:03Z",
+          "number": 590
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/open-susty-scans",
+          "timestamp": "2026-12-30T09:50:52Z",
+          "title": "SCAN: https://civicactions.com",
+          "number": 67,
+          "url": "https://github.com/mgifford/open-susty-scans/issues/67"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/open-susty-scans",
+          "timestamp": "2026-12-30T09:50:52Z",
+          "title": "SCAN: https://civicactions.com",
+          "number": 67,
+          "url": "https://github.com/mgifford/open-susty-scans/issues/67"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/open-susty-scans",
+          "timestamp": "2026-12-30T09:49:26Z",
+          "title": "SCAN: https://civicactions.com",
+          "number": 67,
+          "url": "https://github.com/mgifford/open-susty-scans/issues/67"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/open-susty-scans",
+          "timestamp": "2026-12-30T09:49:26Z",
+          "title": "SCAN: https://civicactions.com",
+          "number": 67,
+          "url": "https://github.com/mgifford/open-susty-scans/issues/67"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T09:49:07Z",
+          "number": 50
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/tune-my-repos",
+          "timestamp": "2026-12-30T09:48:05Z",
+          "number": 203
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/a11y-svg",
+          "timestamp": "2026-12-30T09:48:03Z",
+          "number": 81
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/We4Authors",
+          "timestamp": "2026-12-30T09:48:02Z",
+          "number": 1
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/OpenWealth",
+          "timestamp": "2026-12-30T09:48:00Z",
+          "number": 24
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/accessible-buildings",
+          "timestamp": "2026-12-30T09:47:58Z",
+          "number": 106
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T09:47:42Z",
+          "number": 346
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/pdf-crawler",
+          "timestamp": "2026-12-30T09:47:10Z",
+          "number": 345
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/drupal-core-lab",
+          "timestamp": "2026-12-30T09:47:03Z",
+          "number": 205
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/occ",
+          "timestamp": "2026-12-30T09:46:57Z",
+          "number": 213
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/open-susty-scans",
+          "timestamp": "2026-12-30T09:45:58Z",
+          "title": "SCAN: https://civicactions.com",
+          "number": 67,
+          "url": "https://github.com/mgifford/open-susty-scans/issues/67"
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/open-susty-scans",
+          "timestamp": "2026-12-30T09:45:57Z",
+          "title": "SCAN: https://civicactions.com",
+          "number": 67,
+          "url": "https://github.com/mgifford/open-susty-scans/issues/67"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/occ",
+          "timestamp": "2026-12-30T09:45:41Z",
+          "number": 213
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/open-susty-scans",
+          "timestamp": "2026-12-30T09:44:11Z",
+          "title": "SCAN: https://civicactions.com",
+          "number": 67,
+          "url": "https://github.com/mgifford/open-susty-scans/issues/67"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/occ",
+          "timestamp": "2026-12-30T09:42:57Z",
+          "number": 212
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/open-scans",
+          "timestamp": "2026-12-30T09:40:04Z",
+          "number": 590
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/SUSTAINABILITY.md",
+          "timestamp": "2026-12-30T09:39:06Z",
+          "number": 57
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/ACCESSIBILITY.md",
+          "timestamp": "2026-12-30T09:38:52Z",
+          "number": 195
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/ACCESSIBILITY.md",
+          "timestamp": "2026-12-30T09:38:54Z",
+          "title": "Link Check keeps failing on five Mermaid documentation links",
+          "number": 193,
+          "url": "https://github.com/mgifford/ACCESSIBILITY.md/issues/193"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/FOSDEM-website",
+          "timestamp": "2026-12-30T09:30:50Z",
+          "number": 52
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/open-susty-scans",
+          "timestamp": "2026-12-30T09:12:04Z",
+          "title": "SCAN: https://civicactions.com",
+          "number": 67,
+          "url": "https://github.com/mgifford/open-susty-scans/issues/67"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/open-susty-scans",
+          "timestamp": "2026-12-30T09:09:41Z",
+          "number": 65
+        },
+        {
+          "type": "issue",
+          "repo": "mgifford/open-susty-scans",
+          "timestamp": "2026-12-30T09:09:30Z",
+          "title": "Distinguish source-reported SCI from modeled carbon estimates",
+          "number": 66,
+          "url": "https://github.com/mgifford/open-susty-scans/issues/66"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T09:06:29Z",
+          "number": 49
+        },
+        {
+          "type": "issue comment",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T09:01:36Z",
+          "title": "Phase 5A: Portable HTML, Markdown, ZIP, notes handout and print/PDF exports",
+          "number": 14,
+          "url": "https://github.com/mgifford/marp-live/issues/14"
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T09:01:28Z",
+          "number": 49
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T09:00:02Z",
+          "number": 48
+        },
+        {
+          "type": "pull request",
+          "repo": "mgifford/marp-live",
+          "timestamp": "2026-12-30T08:59:36Z",
+          "number": 47
         }
       ]
     }

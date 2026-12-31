@@ -1,281 +1,481 @@
 {
   "user": "mgifford",
-  "generated": "2026-12-19T15:39:30.686Z",
+  "generated": "2026-12-31T05:45:29.259Z",
   "period": {
     "days": 14,
-    "start": "2026-12-05",
-    "end": "2026-12-19"
+    "start": "2026-12-17",
+    "end": "2026-12-31"
   },
   "source": "GitHub GraphQL contributionsCollection",
   "summary": {
-    "totalContributions": 1370,
+    "totalContributions": 1409,
     "restrictedContributions": 0,
-    "commitContributions": 964,
-    "issueContributions": 10,
-    "pullRequestContributions": 393,
+    "commitContributions": 769,
+    "issueContributions": 159,
+    "pullRequestContributions": 480,
     "pullRequestReviewContributions": 0
   },
   "daily": [
-    {
-      "date": "2026-12-05",
-      "count": 231
-    },
-    {
-      "date": "2026-12-06",
-      "count": 64
-    },
-    {
-      "date": "2026-12-07",
-      "count": 259
-    },
-    {
-      "date": "2026-12-08",
-      "count": 189
-    },
-    {
-      "date": "2026-12-09",
-      "count": 297
-    },
-    {
-      "date": "2026-12-10",
-      "count": 38
-    },
-    {
-      "date": "2026-12-11",
-      "count": 114
-    },
-    {
-      "date": "2026-12-12",
-      "count": 24
-    },
-    {
-      "date": "2026-12-13",
-      "count": 27
-    },
-    {
-      "date": "2026-12-14",
-      "count": 0
-    },
-    {
-      "date": "2026-12-15",
-      "count": 45
-    },
-    {
-      "date": "2026-12-16",
-      "count": 35
-    },
     {
       "date": "2026-12-17",
       "count": 2
     },
     {
       "date": "2026-12-18",
-      "count": 34
+      "count": 21
     },
     {
       "date": "2026-12-19",
-      "count": 11
+      "count": 116
+    },
+    {
+      "date": "2026-12-20",
+      "count": 113
+    },
+    {
+      "date": "2026-12-21",
+      "count": 236
+    },
+    {
+      "date": "2026-12-22",
+      "count": 45
+    },
+    {
+      "date": "2026-12-23",
+      "count": 64
+    },
+    {
+      "date": "2026-12-24",
+      "count": 60
+    },
+    {
+      "date": "2026-12-25",
+      "count": 143
+    },
+    {
+      "date": "2026-12-26",
+      "count": 246
+    },
+    {
+      "date": "2026-12-27",
+      "count": 29
+    },
+    {
+      "date": "2026-12-28",
+      "count": 73
+    },
+    {
+      "date": "2026-12-29",
+      "count": 115
+    },
+    {
+      "date": "2026-12-30",
+      "count": 146
+    },
+    {
+      "date": "2026-12-31",
+      "count": 0
     }
   ],
   "repositories": [
     {
       "repository": "mgifford/occ",
       "private": false,
-      "commits": 244,
-      "issues": 0,
-      "pullRequests": 105,
+      "commits": 159,
+      "issues": 17,
+      "pullRequests": 58,
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/oln",
+      "repository": "mgifford/risky-weather",
       "private": false,
-      "commits": 212,
-      "issues": 0,
-      "pullRequests": 87,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/accessibility-skills",
-      "private": false,
-      "commits": 93,
-      "issues": 0,
-      "pullRequests": 37,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/mgifford.github.io",
-      "private": false,
-      "commits": 81,
-      "issues": 0,
-      "pullRequests": 33,
+      "commits": 96,
+      "issues": 8,
+      "pullRequests": 48,
       "pullRequestReviews": 0
     },
     {
       "repository": "mgifford/open-scans",
       "private": false,
-      "commits": 55,
-      "issues": 8,
+      "commits": 50,
+      "issues": 18,
       "pullRequests": 50,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/marp-live",
+      "private": false,
+      "commits": 0,
+      "issues": 24,
+      "pullRequests": 47,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/pdf-crawler",
+      "private": false,
+      "commits": 24,
+      "issues": 9,
+      "pullRequests": 29,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/vital-core",
+      "private": false,
+      "commits": 27,
+      "issues": 13,
+      "pullRequests": 15,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/drupal-core",
+      "private": false,
+      "commits": 34,
+      "issues": 4,
+      "pullRequests": 10,
       "pullRequestReviews": 0
     },
     {
       "repository": "mgifford/dpg-dpi-govstack-map",
       "private": false,
-      "commits": 58,
-      "issues": 0,
-      "pullRequests": 30,
+      "commits": 26,
+      "issues": 3,
+      "pullRequests": 17,
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/ACCESSIBILITY.md",
+      "repository": "mgifford/timezone-helper",
       "private": false,
-      "commits": 60,
-      "issues": 0,
+      "commits": 26,
+      "issues": 8,
+      "pullRequests": 11,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/oln",
+      "private": false,
+      "commits": 18,
+      "issues": 8,
+      "pullRequests": 15,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/FOSDEM-website",
+      "private": false,
+      "commits": 24,
+      "issues": 3,
+      "pullRequests": 5,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/tune-my-repos",
+      "private": false,
+      "commits": 14,
+      "issues": 3,
       "pullRequests": 14,
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/wcag-spine",
+      "repository": "mgifford/a11y-svg",
       "private": false,
-      "commits": 19,
+      "commits": 13,
       "issues": 0,
-      "pullRequests": 6,
+      "pullRequests": 13,
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/ox.ca",
+      "repository": "mgifford/drupal-core-lab",
       "private": false,
-      "commits": 18,
-      "issues": 0,
-      "pullRequests": 2,
+      "commits": 11,
+      "issues": 5,
+      "pullRequests": 9,
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/ai-baseline",
+      "repository": "mgifford/Containers-Hamlet",
       "private": false,
-      "commits": 16,
+      "commits": 12,
+      "issues": 0,
+      "pullRequests": 12,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "Open-Climate-Resilience-Policies/OCRP",
+      "private": false,
+      "commits": 23,
       "issues": 0,
       "pullRequests": 1,
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/openacr-release-evidence",
+      "repository": "mgifford/permutations",
+      "private": false,
+      "commits": 10,
+      "issues": 9,
+      "pullRequests": 4,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/gh-summary",
       "private": false,
       "commits": 13,
+      "issues": 3,
+      "pullRequests": 6,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/edu-scans",
+      "private": false,
+      "commits": 14,
       "issues": 0,
+      "pullRequests": 7,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/accessibility-skills",
+      "private": false,
+      "commits": 11,
+      "issues": 2,
+      "pullRequests": 5,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/alt-text-scan",
+      "private": false,
+      "commits": 9,
+      "issues": 0,
+      "pullRequests": 8,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/eu-plus-government-scans",
+      "private": false,
+      "commits": 7,
+      "issues": 5,
+      "pullRequests": 4,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/wcag-spine",
+      "private": false,
+      "commits": 10,
+      "issues": 1,
+      "pullRequests": 5,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/dot-gov-scans",
+      "private": false,
+      "commits": 7,
+      "issues": 0,
+      "pullRequests": 7,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/open-susty-scans",
+      "private": false,
+      "commits": 8,
+      "issues": 3,
       "pullRequests": 3,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/OpenWealth",
+      "private": false,
+      "commits": 12,
+      "issues": 0,
+      "pullRequests": 2,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/ox.ca",
+      "private": false,
+      "commits": 8,
+      "issues": 0,
+      "pullRequests": 6,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/ai-baseline",
+      "private": false,
+      "commits": 8,
+      "issues": 0,
+      "pullRequests": 4,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/ACCESSIBILITY.md",
+      "private": false,
+      "commits": 8,
+      "issues": 1,
+      "pullRequests": 2,
       "pullRequestReviews": 0
     },
     {
       "repository": "mgifford/record-a-goose-sighting",
       "private": false,
       "commits": 0,
-      "issues": 0,
-      "pullRequests": 15,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/Funding-FOSS",
-      "private": false,
-      "commits": 14,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/tune-my-repos",
-      "private": false,
-      "commits": 6,
-      "issues": 0,
-      "pullRequests": 5,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/daily-dap",
-      "private": false,
-      "commits": 9,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/drupal-core-lab",
-      "private": false,
-      "commits": 4,
-      "issues": 0,
-      "pullRequests": 2,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/drupal-core",
-      "private": false,
-      "commits": 4,
-      "issues": 0,
-      "pullRequests": 1,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/sunclipse",
-      "private": false,
-      "commits": 5,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/edu-scans",
-      "private": false,
-      "commits": 4,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/blocknote-diff-lab",
-      "private": false,
-      "commits": 2,
-      "issues": 0,
-      "pullRequests": 1,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/eu-plus-government-scans",
-      "private": false,
-      "commits": 3,
-      "issues": 0,
-      "pullRequests": 0,
+      "issues": 2,
+      "pullRequests": 8,
       "pullRequestReviews": 0
     },
     {
       "repository": "mgifford/gh-open-dash",
       "private": false,
-      "commits": 3,
+      "commits": 8,
       "issues": 0,
-      "pullRequests": 0,
+      "pullRequests": 1,
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/vital-core",
+      "repository": "mgifford/AirScript",
+      "private": false,
+      "commits": 4,
+      "issues": 1,
+      "pullRequests": 3,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/markdown-slides-editor",
+      "private": false,
+      "commits": 5,
+      "issues": 0,
+      "pullRequests": 3,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/mgifford.github.io",
+      "private": false,
+      "commits": 3,
+      "issues": 2,
+      "pullRequests": 3,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/open-data-guide",
+      "private": false,
+      "commits": 4,
+      "issues": 0,
+      "pullRequests": 4,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/a11y-maps",
+      "private": false,
+      "commits": 5,
+      "issues": 1,
+      "pullRequests": 1,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/top-task-finder",
+      "private": false,
+      "commits": 3,
+      "issues": 1,
+      "pullRequests": 3,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/a11y-mermaid-studio",
       "private": false,
       "commits": 3,
       "issues": 0,
-      "pullRequests": 0,
+      "pullRequests": 3,
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/dot-gov-scans",
+      "repository": "mgifford/daily-hhs",
+      "private": false,
+      "commits": 3,
+      "issues": 0,
+      "pullRequests": 3,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/drupal-open-dash",
+      "private": false,
+      "commits": 3,
+      "issues": 0,
+      "pullRequests": 3,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/inclusive-emergency-readiness",
+      "private": false,
+      "commits": 3,
+      "issues": 0,
+      "pullRequests": 3,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/open-accessibility-workbench",
+      "private": false,
+      "commits": 3,
+      "issues": 0,
+      "pullRequests": 3,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/openacr-release-evidence",
+      "private": false,
+      "commits": 4,
+      "issues": 1,
+      "pullRequests": 1,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/STYLES.md",
+      "private": false,
+      "commits": 3,
+      "issues": 0,
+      "pullRequests": 3,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/contrast-plus",
       "private": false,
       "commits": 2,
       "issues": 0,
-      "pullRequests": 0,
+      "pullRequests": 2,
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/FASTER",
+      "repository": "mgifford/design-system-lab",
+      "private": false,
+      "commits": 3,
+      "issues": 0,
+      "pullRequests": 1,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/find-publiccode.yml",
       "private": false,
       "commits": 2,
       "issues": 0,
-      "pullRequests": 0,
+      "pullRequests": 2,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/weekly-dispatch",
+      "private": false,
+      "commits": 2,
+      "issues": 0,
+      "pullRequests": 2,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/accessible-buildings",
+      "private": false,
+      "commits": 2,
+      "issues": 0,
+      "pullRequests": 1,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/content-first-wireframe",
+      "private": false,
+      "commits": 2,
+      "issues": 0,
+      "pullRequests": 1,
       "pullRequestReviews": 0
     },
     {
@@ -283,11 +483,19 @@
       "private": false,
       "commits": 2,
       "issues": 0,
-      "pullRequests": 0,
+      "pullRequests": 1,
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/gh-summary",
+      "repository": "mgifford/whisper-slides",
+      "private": false,
+      "commits": 2,
+      "issues": 0,
+      "pullRequests": 1,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/daily-dap",
       "private": false,
       "commits": 2,
       "issues": 0,
@@ -295,7 +503,39 @@
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/html2sign-language",
+      "repository": "mgifford/design-system-scan",
+      "private": false,
+      "commits": 1,
+      "issues": 0,
+      "pullRequests": 1,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/neighbourhood-solar",
+      "private": false,
+      "commits": 1,
+      "issues": 0,
+      "pullRequests": 1,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/pdf-alt-fixer",
+      "private": false,
+      "commits": 1,
+      "issues": 0,
+      "pullRequests": 1,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/SUSTAINABILITY.md",
+      "private": false,
+      "commits": 1,
+      "issues": 0,
+      "pullRequests": 1,
+      "pullRequestReviews": 0
+    },
+    {
+      "repository": "mgifford/wai-yaml-ld",
       "private": false,
       "commits": 2,
       "issues": 0,
@@ -303,47 +543,31 @@
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/open-susty-scans",
+      "repository": "mgifford/wayback-extractor",
       "private": false,
-      "commits": 2,
+      "commits": 1,
       "issues": 0,
-      "pullRequests": 0,
+      "pullRequests": 1,
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/pdf-crawler",
+      "repository": "mgifford/We4Authors",
       "private": false,
-      "commits": 2,
+      "commits": 1,
       "issues": 0,
-      "pullRequests": 0,
+      "pullRequests": 1,
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/svg-review",
+      "repository": "mgifford/wsg-mooc",
       "private": false,
-      "commits": 2,
+      "commits": 1,
       "issues": 0,
-      "pullRequests": 0,
+      "pullRequests": 1,
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/top-task-finder",
-      "private": false,
-      "commits": 2,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/vital-core-nsf",
-      "private": false,
-      "commits": 2,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "AccessLint/accesslint",
+      "repository": "dbsystel/oss-red-flag-checker",
       "private": false,
       "commits": 0,
       "issues": 1,
@@ -351,7 +575,7 @@
       "pullRequestReviews": 0
     },
     {
-      "repository": "ckeditor/ckeditor5",
+      "repository": "dpgcollaborative/dpgc-website",
       "private": false,
       "commits": 0,
       "issues": 1,
@@ -359,58 +583,18 @@
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/a11y-svg",
+      "repository": "dpgcollaborative/solmara-atlas",
       "private": false,
-      "commits": 1,
-      "issues": 0,
+      "commits": 0,
+      "issues": 1,
       "pullRequests": 0,
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/AirScript",
+      "repository": "marcjazz/marp-live",
       "private": false,
-      "commits": 1,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/Containers-Hamlet",
-      "private": false,
-      "commits": 1,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/contrast-plus",
-      "private": false,
-      "commits": 1,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/daily-cap",
-      "private": false,
-      "commits": 1,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/daily-hhs",
-      "private": false,
-      "commits": 1,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/design-system-lab",
-      "private": false,
-      "commits": 1,
-      "issues": 0,
+      "commits": 0,
+      "issues": 1,
       "pullRequests": 0,
       "pullRequestReviews": 0
     },
@@ -423,7 +607,7 @@
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/EchoLocate",
+      "repository": "mgifford/html2sign-language",
       "private": false,
       "commits": 1,
       "issues": 0,
@@ -431,7 +615,7 @@
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/mena-policy-observatory",
+      "repository": "mgifford/python-acr",
       "private": false,
       "commits": 1,
       "issues": 0,
@@ -439,7 +623,7 @@
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/open-market-research-mcp",
+      "repository": "mgifford/unosw.plus",
       "private": false,
       "commits": 1,
       "issues": 0,
@@ -447,63 +631,7 @@
       "pullRequestReviews": 0
     },
     {
-      "repository": "mgifford/OpenWealth",
-      "private": false,
-      "commits": 1,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/vital-core-data",
-      "private": false,
-      "commits": 1,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/vital-core-nsf-data",
-      "private": false,
-      "commits": 1,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/WCAG_by_Role",
-      "private": false,
-      "commits": 1,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/We4Authors",
-      "private": false,
-      "commits": 1,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "mgifford/weekly-dispatch",
-      "private": false,
-      "commits": 1,
-      "issues": 0,
-      "pullRequests": 0,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "ministryofjustice/record-a-goose-sighting",
-      "private": false,
-      "commits": 0,
-      "issues": 0,
-      "pullRequests": 1,
-      "pullRequestReviews": 0
-    },
-    {
-      "repository": "w3c/wai-arrm",
+      "repository": "mgifford/w3c-a11y-maturity-model",
       "private": false,
       "commits": 1,
       "issues": 0,

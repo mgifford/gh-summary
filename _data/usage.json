@@ -1,95 +1,94 @@
 {
-  "generated": "2026-12-19T15:40:00.265Z",
+  "generated": "2026-12-31T05:45:58.796Z",
   "user": "mgifford",
   "period": {
     "days": 14,
-    "start": "2026-12-05",
-    "end": "2026-12-19"
+    "start": "2026-12-17",
+    "end": "2026-12-31"
   },
   "actions": {
     "available": true,
     "reposChecked": 25,
     "reposWithRuns": 23,
-    "totalRuns": 1314,
+    "totalRuns": 1354,
     "byConclusion": {
-      "success": 1156,
-      "cancelled": 15,
-      "failure": 74,
-      "skipped": 36,
-      "startup_failure": 22,
-      "action_required": 2
+      "success": 1142,
+      "failure": 84,
+      "cancelled": 43,
+      "skipped": 75,
+      "startup_failure": 8
     },
-    "estimatedComputeMinutes": 17086,
+    "estimatedComputeMinutes": 14521,
     "topWorkflows": [
       {
-        "repo": "mgifford/vital-core-nsf",
-        "workflow": "scan",
+        "repo": "mgifford/marp-live",
+        "workflow": "Checks",
         "runs": 73,
-        "successRate": 1,
-        "avgDurationSeconds": 177
-      },
-      {
-        "repo": "mgifford/accessibility-skills",
-        "workflow": "CI",
-        "runs": 67,
         "successRate": 0.99,
-        "avgDurationSeconds": 45
+        "avgDurationSeconds": 256
       },
       {
-        "repo": "mgifford/oln",
-        "workflow": "Tests",
-        "runs": 54,
-        "successRate": 1,
-        "avgDurationSeconds": 36
+        "repo": "mgifford/drupal-core-lab",
+        "workflow": "Check cloud/ is up to date",
+        "runs": 50,
+        "successRate": 0.96,
+        "avgDurationSeconds": 3011
       },
       {
         "repo": "mgifford/occ",
         "workflow": "MCP smoke test",
-        "runs": 37,
-        "successRate": 0.97,
-        "avgDurationSeconds": 35
-      },
-      {
-        "repo": "mgifford/record-a-goose-sighting",
-        "workflow": "Build, test and deploy GitHub Pages",
         "runs": 36,
-        "successRate": 0.89,
-        "avgDurationSeconds": 603
+        "successRate": 0.61,
+        "avgDurationSeconds": 61
       },
       {
         "repo": "mgifford/dot-gov-scans",
         "workflow": "Monitor Workflow Health",
-        "runs": 34,
-        "successRate": 0.29,
-        "avgDurationSeconds": 5
+        "runs": 31,
+        "successRate": 0.03,
+        "avgDurationSeconds": 3
       },
       {
-        "repo": "mgifford/open-scans",
-        "workflow": "Accessibility Trend Analysis",
-        "runs": 33,
-        "successRate": 0.97,
-        "avgDurationSeconds": 88
-      },
-      {
-        "repo": "mgifford/dpg-dpi-govstack-map",
-        "workflow": "Dependency Scan",
+        "repo": "mgifford/drupal-core-lab",
+        "workflow": "Lab self-test",
         "runs": 30,
-        "successRate": 0.97,
-        "avgDurationSeconds": 53
+        "successRate": 0.9,
+        "avgDurationSeconds": 5050
       },
       {
         "repo": "mgifford/open-scans",
-        "workflow": "Scan Timed Issues (WEEKLY, MONTHLY, etc.)",
+        "workflow": "Push on main",
         "runs": 30,
         "successRate": 1,
-        "avgDurationSeconds": 211
+        "avgDurationSeconds": 1083
       },
       {
-        "repo": "mgifford/dpg-dpi-govstack-map",
-        "workflow": "Accessibility and Quality Audits",
-        "runs": 29,
-        "successRate": 0.93,
-        "avgDurationSeconds": 403
+        "repo": "mgifford/a11y-svg",
+        "workflow": "Quality Checks",
+        "runs": 30,
+        "successRate": 1,
+        "avgDurationSeconds": 49
+      },
+      {
+        "repo": "mgifford/occ",
+        "workflow": "Accessibility tests",
+        "runs": 27,
+        "successRate": 1,
+        "avgDurationSeconds": 215
+      },
+      {
+        "repo": "mgifford/tune-my-repos",
+        "workflow": "CI",
+        "runs": 27,
+        "successRate": 1,
+        "avgDurationSeconds": 23
+      },
+      {
+        "repo": "mgifford/marp-live",
+        "workflow": "PR branch target",
+        "runs": 26,
+        "successRate": 1,
+        "avgDurationSeconds": 14
       }
     ]
   },
